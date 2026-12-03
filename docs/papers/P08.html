@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>P08 · EquiBot</title>
+  <style>
+    html { background: #fff; color: #111; }
+    body {
+      max-width: 900px;
+      margin: 40px auto;
+      padding: 0 24px 64px;
+      background: #fff;
+      color: #111;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Noto Sans KR", Arial, sans-serif;
+      font-size: 17px;
+      line-height: 1.75;
+    }
+    h1 { margin: 0 0 1.2em; font-size: 2.2em; line-height: 1.25; }
+    h2 {
+      margin: 2.8em 0 0.8em;
+      padding-top: 1.35em;
+      border-top: 1px solid #c9c9c9;
+      font-size: 1.65em;
+      line-height: 1.35;
+    }
+    h1 + h2 { margin-top: 2.2em; }
+    h3 { margin: 1.8em 0 0.6em; font-size: 1.25em; line-height: 1.4; }
+    p { margin: 0.8em 0; }
+    ul, ol { margin: 0.8em 0; padding-left: 1.6em; }
+    li { margin: 0.25em 0; }
+    blockquote {
+      margin: 1.2em 0;
+      padding-left: 1em;
+      border-left: 4px solid #bbb;
+    }
+    table { width: 100%; border-collapse: collapse; margin: 1.2em 0; }
+    th, td { padding: 0.55em 0.7em; border: 1px solid #bbb; text-align: left; vertical-align: top; }
+    code { font-family: ui-monospace, SFMono-Regular, Consolas, monospace; }
+    .equation { margin: 1.2em 0; text-align: center; font-family: Georgia, serif; }
+    .source-note {
+      margin: -0.35em 0 2.2em;
+      padding: 0.85em 1em;
+      background: #f6f7f8;
+      border-left: 3px solid #6b7280;
+      color: #3f4650;
+      font-size: 0.92em;
+    }
+    .source-note a { color: #1d4ed8; }
+  </style>
+</head>
+<body>
+  <article>
+<h1>P08. EquiBot: SIM(3)-Equivariant Diffusion Policy for Generalizable and Data Efficient Learning</h1>
+<div class="source-note"><p>Yang, Jingyun; Cao, Zi-ang; Deng, Congyue; Antonova, Rika; Song, Shuran; Bohg, Jeannette</p>
+<p>2024년 (arXiv 최초 공개) · v2 · PDF 21쪽 · 기하 표현과 좌표 정합</p>
+<p><a href="https://arxiv.org/abs/2407.01479v2">공식 원문·서지</a> · <a href="https://arxiv.org/pdf/2407.01479v2">원문 PDF 열기</a> · <a href="https://arxiv.org/pdf/2407.01479v2">공식 PDF 열기</a></p>
+<p>정리일 2026-12-03 · 독해 범위: 1차 HTML §3.1·서론·공식 프로젝트; 3차 동일 버전 PDF 보존</p></div>
+<blockquote><p>학습 모델의 대칭성이라는 비교 축을 제공한다. TCCP 평가에는 tool–wrist 관계 변화와 wrench 기준점 이동을 추가로 정의해야 한다.</p></blockquote>
+<h2>1. 방법</h2><p>SIM(3) equivariance를 가진 diffusion 정책으로 장면의 이동·회전·크기 변화에 대응하는 행동을 생성한다.</p>
+<h2>2. 실험에서 확인한 범위</h2><p>점군과 로봇 상태를 사용해 기하적 변화에 대한 데이터 효율과 일반화를 평가한다.</p>
+<h2>3. 한계와 해석의 경계</h2><p>장면 전체의 similarity transform과 같은 도구를 다른 위치에서 잡는 상대변환은 다르다. geometric scale equivariance가 힘·토크·관성의 물리 법칙을 자동 보존하지 않는다.</p>
+<h2>4. TCCP 조사에서의 위치</h2><p>학습 모델의 대칭성이라는 비교 축을 제공한다. TCCP 평가에는 tool–wrist 관계 변화와 wrench 기준점 이동을 추가로 정의해야 한다.</p>
+<p>독해 우선순위: 비교. 이 표시는 조사 목적에 따른 판단이며 논문의 품질 순위가 아니다.</p>
+<h2>5. 독해 위치와 출처</h2><p>기존 HTML 본문의 절 단위 독해. PDF는 같은 연구의 원문 보관용이며 새 page 단위 정독으로 기록하지 않았다.</p><p><a href="https://arxiv.org/html/2407.01479v2">기존 독해에 사용한 원문 HTML</a>. 절 위치는 위 독해 범위에 표시했다.</p>
+<p>방법·평가 요약은 원문의 보고이고, TCCP 관련성 및 명시한 범위 해석은 조사자의 판단이다. 전 페이지 정독·실험 재현을 의미하지 않는다.</p><p>arXiv 공개본의 서지다. 이 페이지는 학회 채택 여부를 별도로 추정하지 않는다.</p>
+<p><a href="https://arxiv.org/pdf/2407.01479v2">공개 PDF 출처</a> · <a href="../download_manifest.json">수집 URL·파일 hash 기록</a> · <a href="../readings/P08.md">한국어 Markdown 독해 기록</a></p>
+<p><a href="../papers.html">50편 목록</a> · <a href="../index.html">종합 리뷰</a> · <a href="../tccp.html">TCCP 원자료 검증</a></p>
+</article>
+</body>
+</html>

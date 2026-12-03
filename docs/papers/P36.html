@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>P36 · Universal Manipulation Interface</title>
+  <style>
+    html { background: #fff; color: #111; }
+    body {
+      max-width: 900px;
+      margin: 40px auto;
+      padding: 0 24px 64px;
+      background: #fff;
+      color: #111;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Noto Sans KR", Arial, sans-serif;
+      font-size: 17px;
+      line-height: 1.75;
+    }
+    h1 { margin: 0 0 1.2em; font-size: 2.2em; line-height: 1.25; }
+    h2 {
+      margin: 2.8em 0 0.8em;
+      padding-top: 1.35em;
+      border-top: 1px solid #c9c9c9;
+      font-size: 1.65em;
+      line-height: 1.35;
+    }
+    h1 + h2 { margin-top: 2.2em; }
+    h3 { margin: 1.8em 0 0.6em; font-size: 1.25em; line-height: 1.4; }
+    p { margin: 0.8em 0; }
+    ul, ol { margin: 0.8em 0; padding-left: 1.6em; }
+    li { margin: 0.25em 0; }
+    blockquote {
+      margin: 1.2em 0;
+      padding-left: 1em;
+      border-left: 4px solid #bbb;
+    }
+    table { width: 100%; border-collapse: collapse; margin: 1.2em 0; }
+    th, td { padding: 0.55em 0.7em; border: 1px solid #bbb; text-align: left; vertical-align: top; }
+    code { font-family: ui-monospace, SFMono-Regular, Consolas, monospace; }
+    .equation { margin: 1.2em 0; text-align: center; font-family: Georgia, serif; }
+    .source-note {
+      margin: -0.35em 0 2.2em;
+      padding: 0.85em 1em;
+      background: #f6f7f8;
+      border-left: 3px solid #6b7280;
+      color: #3f4650;
+      font-size: 0.92em;
+    }
+    .source-note a { color: #1d4ed8; }
+  </style>
+</head>
+<body>
+  <article>
+<h1>P36. Universal Manipulation Interface: In-The-Wild Robot Teaching Without In-The-Wild Robots</h1>
+<div class="source-note"><p>Chi, Cheng; Xu, Zhenjia; Pan, Chuer; Cousineau, Eric; Burchfiel, Benjamin; Feng, Siyuan; Tedrake, Russ; Song, Shuran</p>
+<p>2024년 (arXiv 최초 공개) · v3 · PDF 18쪽 · 시연 수집과 행동 label</p>
+<p><a href="https://arxiv.org/abs/2402.10329v3">공식 원문·서지</a> · <a href="https://arxiv.org/pdf/2402.10329v3">원문 PDF 열기</a> · <a href="https://arxiv.org/pdf/2402.10329v3">공식 PDF 열기</a></p>
+<p>정리일 2026-12-03 · 독해 범위: PDF §III interface, §IV–V 평가, §VIII 제한점 선별 독해</p></div>
+<blockquote><p>tool-centric 표현과 함께 고려할 데이터 인터페이스 연구다. 힘을 추가하는 ForceMimic·FARM 및 action label 문제를 다루는 Mind the Gap·BRIDGE를 연결해서 읽어야 한다.</p></blockquote>
+<h2>1. 방법</h2><p>UMI는 사람이 들고 사용하는 gripper와 로봇에 장착하는 gripper의 관측·기구 구성을 맞춘다. 손목 camera와 SLAM으로 수집한 동작을 로봇 정책 학습에 연결하고, 배포 로봇에서 가능한 시연을 선별한다.</p>
+<h2>2. 실험에서 확인한 범위</h2><p>§III의 interface 설계와 §IV–V의 평가를 읽었다. cup arrangement, tossing, cloth folding, dish washing의 네 실물 작업에서 다양한 동작과 환경을 다룬다.</p>
+<h2>3. 한계와 해석의 경계</h2><p>수집 시점에 로봇의 운동학 한계를 모르므로 데이터 filtering이 필요하다. SLAM은 장면 texture에 의존한다. 관측된 사람 동작이 접촉 중 로봇 controller의 desired target과 동일한지는 별도 문제다.</p>
+<h2>4. TCCP 조사에서의 위치</h2><p>tool-centric 표현과 함께 고려할 데이터 인터페이스 연구다. 힘을 추가하는 ForceMimic·FARM 및 action label 문제를 다루는 Mind the Gap·BRIDGE를 연결해서 읽어야 한다.</p>
+<p>독해 우선순위: 비교. 이 표시는 조사 목적에 따른 판단이며 논문의 품질 순위가 아니다.</p>
+<h2>5. 독해 위치와 출처</h2><p><a href="https://arxiv.org/pdf/2402.10329v3#page=3">PDF p.3</a>, <a href="https://arxiv.org/pdf/2402.10329v3#page=4">PDF p.4</a>, <a href="https://arxiv.org/pdf/2402.10329v3#page=6">PDF p.6</a>, <a href="https://arxiv.org/pdf/2402.10329v3#page=7">PDF p.7</a>, <a href="https://arxiv.org/pdf/2402.10329v3#page=11">PDF p.11</a></p>
+<p>방법·평가 요약은 원문의 보고이고, TCCP 관련성 및 명시한 범위 해석은 조사자의 판단이다. 전 페이지 정독·실험 재현을 의미하지 않는다.</p><p>arXiv 공개본의 서지다. 이 페이지는 학회 채택 여부를 별도로 추정하지 않는다.</p>
+<p><a href="https://arxiv.org/pdf/2402.10329v3">공개 PDF 출처</a> · <a href="../download_manifest.json">수집 URL·파일 hash 기록</a> · <a href="../readings/P36.md">한국어 Markdown 독해 기록</a></p>
+<p><a href="../papers.html">50편 목록</a> · <a href="../index.html">종합 리뷰</a> · <a href="../tccp.html">TCCP 원자료 검증</a></p>
+</article>
+</body>
+</html>

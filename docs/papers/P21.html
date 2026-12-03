@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>P21 · TRI-STAR</title>
+  <style>
+    html { background: #fff; color: #111; }
+    body {
+      max-width: 900px;
+      margin: 40px auto;
+      padding: 0 24px 64px;
+      background: #fff;
+      color: #111;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Noto Sans KR", Arial, sans-serif;
+      font-size: 17px;
+      line-height: 1.75;
+    }
+    h1 { margin: 0 0 1.2em; font-size: 2.2em; line-height: 1.25; }
+    h2 {
+      margin: 2.8em 0 0.8em;
+      padding-top: 1.35em;
+      border-top: 1px solid #c9c9c9;
+      font-size: 1.65em;
+      line-height: 1.35;
+    }
+    h1 + h2 { margin-top: 2.2em; }
+    h3 { margin: 1.8em 0 0.6em; font-size: 1.25em; line-height: 1.4; }
+    p { margin: 0.8em 0; }
+    ul, ol { margin: 0.8em 0; padding-left: 1.6em; }
+    li { margin: 0.25em 0; }
+    blockquote {
+      margin: 1.2em 0;
+      padding-left: 1em;
+      border-left: 4px solid #bbb;
+    }
+    table { width: 100%; border-collapse: collapse; margin: 1.2em 0; }
+    th, td { padding: 0.55em 0.7em; border: 1px solid #bbb; text-align: left; vertical-align: top; }
+    code { font-family: ui-monospace, SFMono-Regular, Consolas, monospace; }
+    .equation { margin: 1.2em 0; text-align: center; font-family: Georgia, serif; }
+    .source-note {
+      margin: -0.35em 0 2.2em;
+      padding: 0.85em 1em;
+      background: #f6f7f8;
+      border-left: 3px solid #6b7280;
+      color: #3f4650;
+      font-size: 0.92em;
+    }
+    .source-note a { color: #1d4ed8; }
+  </style>
+</head>
+<body>
+  <article>
+<h1>P21. Rapidly Learning Generalizable and Robot-Agnostic Tool-Use Skills for a Wide Range of Tasks</h1>
+<div class="source-note"><p>Meiying Qin; Jake Brawer; Brian Scassellati</p>
+<p>2021년 (출판 서지) · 저자·기관 공개 PDF · PDF 22쪽 · 도구 기능점과 작업 관계</p>
+<p><a href="https://www.frontiersin.org/journals/robotics-and-ai/articles/10.3389/frobt.2021.726463/full">공식 원문·서지</a> · <a href="https://scazlab.yale.edu/sites/default/files/files/Rapidly_Learning_FRONTIERS21.pdf">원문 PDF 열기</a> · <a href="https://scazlab.yale.edu/sites/default/files/files/Rapidly_Learning_FRONTIERS21.pdf">공식 PDF 열기</a></p>
+<p>정리일 2026-12-03 · 독해 범위: PDF §1.1, §2 지각/변환, §3, §4.4</p></div>
+<blockquote><p>tool 중심 전이는 TCCP 이전부터 폭넓게 연구됐다. 그중 접촉 물리를 다루지 않는 부분이 어디인지 구체적으로 비교할 수 있다.</p></blockquote>
+<h2>1. 방법</h2><p>목표 기반 taxonomy와 tool–manipulandum contact pose·tool trajectory로 기술을 표현한다. 물체 형상 대응과 tool–EE 변환으로 대체 도구·로봇에 전달한다.</p>
+<h2>2. 실험에서 확인한 범위</h2><p>7개 작업을 다루되 screwdriver는 시뮬레이션, writing은 정성 시연이다. 다른 도구·대상 및 세 로봇으로의 전이를 시험한다.</p>
+<h2>3. 한계와 해석의 경계</h2><p>§4.4는 position control만 사용하고 force feedback을 다루지 않는다고 명시한다. rigid object·정확한 지각·full 3D model이 필요하며 자동 파지는 평가에서 시연하지 않았다.</p>
+<h2>4. TCCP 조사에서의 위치</h2><p>tool 중심 전이는 TCCP 이전부터 폭넓게 연구됐다. 그중 접촉 물리를 다루지 않는 부분이 어디인지 구체적으로 비교할 수 있다.</p>
+<p>독해 우선순위: 비교. 이 표시는 조사 목적에 따른 판단이며 논문의 품질 순위가 아니다.</p>
+<h2>5. 독해 위치와 출처</h2><p><a href="https://scazlab.yale.edu/sites/default/files/files/Rapidly_Learning_FRONTIERS21.pdf#page=2">PDF p.2</a>, <a href="https://scazlab.yale.edu/sites/default/files/files/Rapidly_Learning_FRONTIERS21.pdf#page=7">PDF p.7</a>, <a href="https://scazlab.yale.edu/sites/default/files/files/Rapidly_Learning_FRONTIERS21.pdf#page=11">PDF p.11</a>, <a href="https://scazlab.yale.edu/sites/default/files/files/Rapidly_Learning_FRONTIERS21.pdf#page=17">PDF p.17</a>, <a href="https://scazlab.yale.edu/sites/default/files/files/Rapidly_Learning_FRONTIERS21.pdf#page=20">PDF p.20</a></p>
+<p>방법·평가 요약은 원문의 보고이고, TCCP 관련성 및 명시한 범위 해석은 조사자의 판단이다. 전 페이지 정독·실험 재현을 의미하지 않는다.</p><p>확보 서지의 출판 정보: Frontiers in Robotics and AI 8:726463 (2021)</p>
+<p><a href="https://scazlab.yale.edu/sites/default/files/files/Rapidly_Learning_FRONTIERS21.pdf">공개 PDF 출처</a> · <a href="../download_manifest.json">수집 URL·파일 hash 기록</a> · <a href="../readings/P21.md">한국어 Markdown 독해 기록</a></p>
+<p><a href="../papers.html">50편 목록</a> · <a href="../index.html">종합 리뷰</a> · <a href="../tccp.html">TCCP 원자료 검증</a></p>
+</article>
+</body>
+</html>

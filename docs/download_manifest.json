@@ -1,0 +1,498 @@
+[
+  {
+    "id": "P01",
+    "title": "kPAM 2.0: Feedback Control for Category-Level Robotic Manipulation",
+    "source_url": "https://arxiv.org/abs/2102.06279v1",
+    "pdf_url": "https://groups.csail.mit.edu/robotics-center/public_papers/Gao20b.pdf",
+    "version": "v1",
+    "pages": 8,
+    "bytes": 3359325,
+    "sha256": "e1ba6c04b8390d19a968da96d2f35c6d8a27ee0f7ec20013a65fb871e0455ef6"
+  },
+  {
+    "id": "P02",
+    "title": "Canonical Policy: Learning Canonical 3D Representation for SE(3)-Equivariant Policy",
+    "source_url": "https://arxiv.org/abs/2505.18474v2",
+    "pdf_url": "https://arxiv.org/pdf/2505.18474v2",
+    "version": "v2",
+    "pages": 20,
+    "bytes": 15479642,
+    "sha256": "e30285be71a55015cd771a34b19735619a2c852235f0d8fc6afb4032dece5733"
+  },
+  {
+    "id": "P03",
+    "title": "Learning from 10 Demos: Generalisable and Sample-Efficient Policy Learning with Oriented Affordance Frames",
+    "source_url": "https://arxiv.org/abs/2410.12124v2",
+    "pdf_url": "https://arxiv.org/pdf/2410.12124v2",
+    "version": "v2",
+    "pages": 19,
+    "bytes": 37823898,
+    "sha256": "b1044a06a0a198215a53a9c093f22ff7307d26f7f5e13c06aa6405a1342568f1"
+  },
+  {
+    "id": "P04",
+    "title": "Tool-as-Interface: Learning Robot Policies from Observing Human Tool Use",
+    "source_url": "https://arxiv.org/abs/2504.04612v2",
+    "pdf_url": "https://arxiv.org/pdf/2504.04612v2",
+    "version": "v2",
+    "pages": 19,
+    "bytes": 3845727,
+    "sha256": "f978ab48a739fc0106af7eb7ae02b123f1aef2b09b8ba79e304e555abe525b6b"
+  },
+  {
+    "id": "P05",
+    "title": "Force Policy: Learning Hybrid Force-Position Control Policy under Interaction Frame for Contact-Rich Manipulation",
+    "source_url": "https://arxiv.org/abs/2602.22088v2",
+    "pdf_url": "https://arxiv.org/pdf/2602.22088v2",
+    "version": "v2",
+    "pages": 24,
+    "bytes": 12521602,
+    "sha256": "32f6abdeacef110e29c8239bb80afc1b997dce84937a765b55260e00c7b82034"
+  },
+  {
+    "id": "P06",
+    "title": "Adaptive Compliance Policy: Learning Approximate Compliance for Diffusion Guided Control",
+    "source_url": "https://arxiv.org/abs/2410.09309v2",
+    "pdf_url": "https://arxiv.org/pdf/2410.09309v2",
+    "version": "v2",
+    "pages": 8,
+    "bytes": 3528969,
+    "sha256": "79871d41eba042447af678baaebe3449565d5d4e1a22aa5d8e2b45ca477456b7"
+  },
+  {
+    "id": "P07",
+    "title": "Flow with the Force Field: Learning 3D Compliant Flow Matching Policies from Force and Demonstration-Guided Simulation Data",
+    "source_url": "https://arxiv.org/abs/2510.02738v3",
+    "pdf_url": "https://arxiv.org/pdf/2510.02738v3",
+    "version": "v3",
+    "pages": 8,
+    "bytes": 3552188,
+    "sha256": "4f26075addd6cac19087e352fa37f4140b1bc21c959f9ba41996e3dd91aaa2fb"
+  },
+  {
+    "id": "P08",
+    "title": "EquiBot: SIM(3)-Equivariant Diffusion Policy for Generalizable and Data Efficient Learning",
+    "source_url": "https://arxiv.org/abs/2407.01479v2",
+    "pdf_url": "https://arxiv.org/pdf/2407.01479v2",
+    "version": "v2",
+    "pages": 21,
+    "bytes": 15150366,
+    "sha256": "00b111de1a9cb716d030567bf3607e43e294c42772231183990f64bca4daadd4"
+  },
+  {
+    "id": "P09",
+    "title": "A Tutorial on Task-Parameterized Movement Learning and Retrieval",
+    "source_url": "https://publications.idiap.ch/publications/show/3231",
+    "pdf_url": "https://publications.idiap.ch/attachments/papers/2016/Calinon_JIST_2015.pdf",
+    "pages": 28,
+    "bytes": 8428418,
+    "sha256": "6287b10cfeca4c6805d6d8880821ce3d0e9882658aebc300432ae4a3c21014eb"
+  },
+  {
+    "id": "P10",
+    "title": "Invariant Descriptors of Motion and Force Trajectories for Interpreting Object Manipulation Tasks in Contact",
+    "source_url": "https://arxiv.org/abs/2306.10926v2",
+    "pdf_url": "https://arxiv.org/pdf/2306.10926v2",
+    "version": "v2",
+    "pages": 20,
+    "bytes": 7310370,
+    "sha256": "c95f3ea5c22dd50d693564a204b72dd2fd2e2e986cdd15fba32fdf85417bcc7e"
+  },
+  {
+    "id": "P11",
+    "title": "Force-and-Motion Constrained Planning for Tool Use",
+    "source_url": "https://lis.csail.mit.edu/pubs/holladay-iros19.pdf",
+    "pdf_url": "https://lis.csail.mit.edu/pubs/holladay-iros19.pdf",
+    "pages": 8,
+    "bytes": 6267990,
+    "sha256": "8d15cea4282067abe58d3037da75fce50b5ca9dfc84c3833d29c7beceff87ad5"
+  },
+  {
+    "id": "P12",
+    "title": "Automatic Derivation of an Optimal Task Frame for Learning and Controlling Contact-Rich Tasks",
+    "source_url": "https://arxiv.org/abs/2404.01900v3",
+    "pdf_url": "https://arxiv.org/pdf/2404.01900v3",
+    "version": "v3",
+    "pages": 20,
+    "bytes": 2632693,
+    "sha256": "c36ade77230f06e74c5ecb98e92837aaaaf666f3f69875247f57f5ef7baa3056"
+  },
+  {
+    "id": "P13",
+    "title": "Force/Torque-Based Kinematic Adaptation for Robotic Manipulation Tasks",
+    "source_url": "https://arxiv.org/abs/2608.21592v1",
+    "pdf_url": "https://arxiv.org/pdf/2608.21592v1",
+    "version": "v1",
+    "pages": 29,
+    "bytes": 782157,
+    "sha256": "9758dc9f41d51b13fa013ebc5b9246a64970cd94af8e03c080fc98f556a49d3c"
+  },
+  {
+    "id": "P14",
+    "title": "Physics-Conditioned Grasping for Stable Tool Use",
+    "source_url": "https://arxiv.org/abs/2505.01399v3",
+    "pdf_url": "https://arxiv.org/pdf/2505.01399v3",
+    "version": "v3",
+    "pages": 8,
+    "bytes": 4705777,
+    "sha256": "65c18f06150734bbdc4276a91aa9fb44243cb9611487383a6d12429505a1f3df"
+  },
+  {
+    "id": "P15",
+    "title": "Safe Self-Supervised Learning in Real of Visuo-Tactile Feedback Policies for Industrial Insertion",
+    "source_url": "https://arxiv.org/abs/2210.01340v2",
+    "pdf_url": "https://arxiv.org/pdf/2210.01340v2",
+    "version": "v2",
+    "pages": 7,
+    "bytes": 12264766,
+    "sha256": "fd518ab1f076aadfb8aa94cc76268db56658fa3eb8b2d428dd4802fac53cc038"
+  },
+  {
+    "id": "P16",
+    "title": "ForceMimic: Force-Centric Imitation Learning with Force-Motion Capture System for Contact-Rich Manipulation",
+    "source_url": "https://arxiv.org/abs/2410.07554v3",
+    "pdf_url": "https://arxiv.org/pdf/2410.07554v3",
+    "version": "v3",
+    "pages": 8,
+    "bytes": 1736438,
+    "sha256": "c9cc21e5c146b07556e49625efd9ebaebb6c8d3d0cb6cb0c263e046fa21a3027"
+  },
+  {
+    "id": "P17",
+    "title": "Mind the Gap: Rethinking I/O Design for Contact-Rich Visuomotor Policy Learning",
+    "source_url": "https://arxiv.org/abs/2602.08776v2",
+    "pdf_url": "https://arxiv.org/pdf/2602.08776v2",
+    "version": "v2",
+    "pages": 16,
+    "bytes": 14624240,
+    "sha256": "b210261cb89a60e41840131be16d02469a6306c1bfa31f4f2e62eb8ebb398688"
+  },
+  {
+    "id": "P18",
+    "title": "Spatially Conditioned Diffusion Policy: Learning Precise and Robust Manipulation with a Single RGB Camera",
+    "source_url": "https://arxiv.org/abs/2606.14535v2",
+    "pdf_url": "https://arxiv.org/pdf/2606.14535v2",
+    "version": "v2",
+    "pages": 17,
+    "bytes": 2058923,
+    "sha256": "89a378effed1fbbeed615e4fa191c53d9b615768ebbb65fb92fdcda565bcd86c"
+  },
+  {
+    "id": "P19",
+    "title": "kPAM: KeyPoint Affordances for Category-Level Robotic Manipulation",
+    "source_url": "https://arxiv.org/abs/1903.06684v2",
+    "pdf_url": "https://arxiv.org/pdf/1903.06684v2",
+    "version": "v2",
+    "pages": 26,
+    "bytes": 6100108,
+    "sha256": "37cc5ba0fd585e627e8573fb13c12d909f204b5d347ee4579a7947d8aa2dc7a8"
+  },
+  {
+    "id": "P20",
+    "title": "KETO: Learning Keypoint Representations for Tool Manipulation",
+    "source_url": "https://arxiv.org/abs/1910.11977v2",
+    "pdf_url": "https://arxiv.org/pdf/1910.11977v2",
+    "version": "v2",
+    "pages": 8,
+    "bytes": 4933499,
+    "sha256": "a60d75667699946e9fe5937b1f2aee096971991359384e916d58bd5e22a19ef5"
+  },
+  {
+    "id": "P21",
+    "title": "Rapidly Learning Generalizable and Robot-Agnostic Tool-Use Skills for a Wide Range of Tasks",
+    "source_url": "https://www.frontiersin.org/journals/robotics-and-ai/articles/10.3389/frobt.2021.726463/full",
+    "pdf_url": "https://scazlab.yale.edu/sites/default/files/files/Rapidly_Learning_FRONTIERS21.pdf",
+    "pages": 22,
+    "bytes": 4209168,
+    "sha256": "5e49b68d8b24369e54539f75bd7ca76cbb316e4c3dbece57b0576babe5a8ece4"
+  },
+  {
+    "id": "P22",
+    "title": "Identifying Physical Interactions in Contact-Based Robot Manipulation for Learning from Demonstration",
+    "source_url": "https://doi.org/10.1002/adrr.202500109",
+    "pdf_url": "https://ris.utwente.nl/ws/portalfiles/portal/509614706/adv_robot_res_-_2025_-_Overbeek_-_Identifying_Physical_Interactions_in_Contact_Based_Robot_Manipulation_for_Learning_from.pdf",
+    "pages": 20,
+    "bytes": 3076512,
+    "sha256": "861a7fa20a0168faece3f23a7d73a2c1113a1267bfc3bbe15758cbfcb13261fc"
+  },
+  {
+    "id": "P23",
+    "title": "Variable Impedance Control in End-Effector Space: An Action Space for Reinforcement Learning in Contact-Rich Tasks",
+    "source_url": "https://arxiv.org/abs/1906.08880v2",
+    "pdf_url": "https://arxiv.org/pdf/1906.08880v2",
+    "version": "v2",
+    "pages": 8,
+    "bytes": 5171842,
+    "sha256": "c79a098ddf2ddea9c534b552d0f82557378803b97199d80cce88418c5c0327fb"
+  },
+  {
+    "id": "P24",
+    "title": "Learning Variable Impedance Control for Contact Sensitive Tasks",
+    "source_url": "https://arxiv.org/abs/1907.07500v2",
+    "pdf_url": "https://arxiv.org/pdf/1907.07500v2",
+    "version": "v2",
+    "pages": 8,
+    "bytes": 5846606,
+    "sha256": "be9c6a029b3284db1032d7ef2d41483552a48b640db4e9acd76c22a3c61987c9"
+  },
+  {
+    "id": "P25",
+    "title": "FoAR: Force-Aware Reactive Policy for Contact-Rich Robotic Manipulation",
+    "source_url": "https://arxiv.org/abs/2411.15753v2",
+    "pdf_url": "https://arxiv.org/pdf/2411.15753v2",
+    "version": "v2",
+    "pages": 9,
+    "bytes": 2560058,
+    "sha256": "bc6061404a8d41d1cf23288385bb6604b87494d329c7a572074d37e6516c53fd"
+  },
+  {
+    "id": "P26",
+    "title": "ForceVLA: Enhancing VLA Models with a Force-aware MoE for Contact-rich Manipulation",
+    "source_url": "https://arxiv.org/abs/2505.22159v3",
+    "pdf_url": "https://arxiv.org/pdf/2505.22159v3",
+    "version": "v3",
+    "pages": 20,
+    "bytes": 10312085,
+    "sha256": "1327311916c59b84a866b2b2fd5849bd27bbbf68ccebe302560abfcb9e52e3ca"
+  },
+  {
+    "id": "P27",
+    "title": "Wrench-ACT: Enhancing Robot Policies for Contact Rich Behavior Using Direct Wrench Control",
+    "source_url": "https://arxiv.org/abs/2609.37552v1",
+    "pdf_url": "https://arxiv.org/pdf/2609.37552v1",
+    "version": "v1",
+    "pages": 8,
+    "bytes": 5752967,
+    "sha256": "d6641934e35aecc32b1f1c3cc3e79ea7134d4d633d6151592436622bb9035a28"
+  },
+  {
+    "id": "P28",
+    "title": "ForceDelta-VLA: Distilling Force-Conditioned Action Corrections for Contact-Rich Manipulation",
+    "source_url": "https://arxiv.org/abs/2609.18242v2",
+    "pdf_url": "https://arxiv.org/pdf/2609.18242v2",
+    "version": "v2",
+    "pages": 8,
+    "bytes": 4861678,
+    "sha256": "575a665f36bcc3fb1b17f14100587d03b2a24a86b12cdacb866844deae2fd321"
+  },
+  {
+    "id": "P29",
+    "title": "Demystifying When and Why VLAs Fail in Contact-Rich Tasks and How to Fix Them",
+    "source_url": "https://arxiv.org/abs/2608.01402v2",
+    "pdf_url": "https://arxiv.org/pdf/2608.01402v2",
+    "version": "v2",
+    "pages": 17,
+    "bytes": 40877882,
+    "sha256": "0aafae4a0f25db8bfa03c2595a90da1dbf4f906d7077eac7a9f476c0f424d960"
+  },
+  {
+    "id": "P30",
+    "title": "Neural Descriptor Fields: SE(3)-Equivariant Object Representations for Manipulation",
+    "source_url": "https://arxiv.org/abs/2112.05124v1",
+    "pdf_url": "https://arxiv.org/pdf/2112.05124v1",
+    "version": "v1",
+    "pages": 9,
+    "bytes": 14690056,
+    "sha256": "aee9e41933d196ffcc80c70510f13636ce32426886626e84be863c6a63955de9"
+  },
+  {
+    "id": "P31",
+    "title": "SE(3)-Equivariant Relational Rearrangement with Neural Descriptor Fields",
+    "source_url": "https://arxiv.org/abs/2211.09786v1",
+    "pdf_url": "https://arxiv.org/pdf/2211.09786v1",
+    "version": "v1",
+    "pages": 30,
+    "bytes": 7693549,
+    "sha256": "7ca46305e96d0f7b5146678790c2db575a81ff7e67c8350e1e6de70f83e1c87a"
+  },
+  {
+    "id": "P32",
+    "title": "TAX-Pose: Task-Specific Cross-Pose Estimation for Robot Manipulation",
+    "source_url": "https://arxiv.org/abs/2211.09325v3",
+    "pdf_url": "https://arxiv.org/pdf/2211.09325v3",
+    "version": "v3",
+    "pages": 31,
+    "bytes": 3734153,
+    "sha256": "07bb7f64243875a74e1b6a06fc101fc9c8ab93e78b04b2934df4ee769cd1a2c8"
+  },
+  {
+    "id": "P33",
+    "title": "SE(3)-DiffusionFields: Learning smooth cost functions for joint grasp and motion optimization through diffusion",
+    "source_url": "https://arxiv.org/abs/2209.03855v4",
+    "pdf_url": "https://arxiv.org/pdf/2209.03855v4",
+    "version": "v4",
+    "pages": 19,
+    "bytes": 3423270,
+    "sha256": "a08c6a54bed308ed55b04cf8b476c60616af94a01946d7949bcdfe253b6c664f"
+  },
+  {
+    "id": "P34",
+    "title": "Diffusion Policy: Visuomotor Policy Learning via Action Diffusion",
+    "source_url": "https://arxiv.org/abs/2303.04137v5",
+    "pdf_url": "https://arxiv.org/pdf/2303.04137v5",
+    "version": "v5",
+    "pages": 19,
+    "bytes": 6192199,
+    "sha256": "b65c474b696a4802d8f1457d86b637ce2c5521412570d3aa928cd54563babc8f"
+  },
+  {
+    "id": "P35",
+    "title": "3D Diffusion Policy: Generalizable Visuomotor Policy Learning via Simple 3D Representations",
+    "source_url": "https://arxiv.org/abs/2403.03954v7",
+    "pdf_url": "https://arxiv.org/pdf/2403.03954v7",
+    "version": "v7",
+    "pages": 17,
+    "bytes": 14149153,
+    "sha256": "916ecb6011e5e311daa9a8ca53d0ec2d8f44f7d2034d9ba368de7102737d9682"
+  },
+  {
+    "id": "P36",
+    "title": "Universal Manipulation Interface: In-The-Wild Robot Teaching Without In-The-Wild Robots",
+    "source_url": "https://arxiv.org/abs/2402.10329v3",
+    "pdf_url": "https://arxiv.org/pdf/2402.10329v3",
+    "version": "v3",
+    "pages": 18,
+    "bytes": 7570839,
+    "sha256": "a9452cbaf9f5d2a77d5f8b631632fa7f45ae4bbc32400be1cc939b91a36e1609"
+  },
+  {
+    "id": "P37",
+    "title": "RISE: 3D Perception Makes Real-World Robot Imitation Simple and Effective",
+    "source_url": "https://arxiv.org/abs/2404.12281v3",
+    "pdf_url": "https://arxiv.org/pdf/2404.12281v3",
+    "version": "v3",
+    "pages": 10,
+    "bytes": 7704526,
+    "sha256": "41c935d9b108990e3c8829d9ccac53eb162dc3befe856ed4437e483e764ece7b"
+  },
+  {
+    "id": "P38",
+    "title": "MimicTouch: Leveraging Multi-modal Human Tactile Demonstrations for Contact-rich Manipulation",
+    "source_url": "https://arxiv.org/abs/2310.16917v4",
+    "pdf_url": "https://arxiv.org/pdf/2310.16917v4",
+    "version": "v4",
+    "pages": 22,
+    "bytes": 25948284,
+    "sha256": "cfcdd122c504e37162d3b9bbf7fd71a273a72461490605bf4690cb7ff88f2798"
+  },
+  {
+    "id": "P39",
+    "title": "Reactive Diffusion Policy: Slow-Fast Visual-Tactile Policy Learning for Contact-Rich Manipulation",
+    "source_url": "https://arxiv.org/abs/2503.02881v3",
+    "pdf_url": "https://arxiv.org/pdf/2503.02881v3",
+    "version": "v3",
+    "pages": 18,
+    "bytes": 6373880,
+    "sha256": "98e20028e85124b7bffe2dee9775ae4cc8bdee94f65a73841d1ea910ab5cb0ad"
+  },
+  {
+    "id": "P40",
+    "title": "VLA-Touch: Enhancing Vision-Language-Action Models with Dual-Level Tactile Feedback",
+    "source_url": "https://arxiv.org/abs/2507.17294v2",
+    "pdf_url": "https://arxiv.org/pdf/2507.17294v2",
+    "version": "v2",
+    "pages": 18,
+    "bytes": 4268257,
+    "sha256": "886b8f3f13695da2e802c07fe301c9d3c9f166540f357a004263ea8542d89d98"
+  },
+  {
+    "id": "P41",
+    "title": "Tactile-Conditioned Diffusion Policy for Force-Aware Robotic Manipulation",
+    "source_url": "https://arxiv.org/abs/2510.13324v1",
+    "pdf_url": "https://arxiv.org/pdf/2510.13324v1",
+    "version": "v1",
+    "pages": 9,
+    "bytes": 8287031,
+    "sha256": "126ae7cabb9e5107f6c79ef932158718e949237332331eee418805077e4e7106"
+  },
+  {
+    "id": "P42",
+    "title": "Bridging Handheld and Teleoperated Supervision for Contact-Rich Manipulation via State-Gated Experts",
+    "source_url": "https://arxiv.org/abs/2606.26603v2",
+    "pdf_url": "https://arxiv.org/pdf/2606.26603v2",
+    "version": "v2",
+    "pages": 8,
+    "bytes": 13154363,
+    "sha256": "9c5392c872380d13891f1391e8d3b92fc07569e2cbe08c50127773a09b5259f4"
+  },
+  {
+    "id": "P43",
+    "title": "PolyTouch: A Robust Multi-Modal Tactile Sensor for Contact-rich Manipulation Using Tactile-Diffusion Policies",
+    "source_url": "https://arxiv.org/abs/2504.19341v1",
+    "pdf_url": "https://arxiv.org/pdf/2504.19341v1",
+    "version": "v1",
+    "pages": 7,
+    "bytes": 2762799,
+    "sha256": "3865d8b7248cd3ab30a7642f0f43c58882e4c566ae4a41c8bc77578a5eb86309"
+  },
+  {
+    "id": "P44",
+    "title": "Learning Contact-Rich Manipulation Skills with Guided Policy Search",
+    "source_url": "https://arxiv.org/abs/1501.05611v2",
+    "pdf_url": "https://arxiv.org/pdf/1501.05611v2",
+    "version": "v2",
+    "pages": 8,
+    "bytes": 2192445,
+    "sha256": "29d8bac752478b2be06df316b40defb3ddce3930709f0914763c2c927de3d974"
+  },
+  {
+    "id": "P45",
+    "title": "Residual Reinforcement Learning for Robot Control",
+    "source_url": "https://arxiv.org/abs/1812.03201v2",
+    "pdf_url": "https://arxiv.org/pdf/1812.03201v2",
+    "version": "v2",
+    "pages": 8,
+    "bytes": 2959124,
+    "sha256": "c6279120f9e0a799a9d7a943a5624a5738250e588f99c5fc8a9fac28e2039641"
+  },
+  {
+    "id": "P46",
+    "title": "Factory: Fast Contact for Robotic Assembly",
+    "source_url": "https://arxiv.org/abs/2205.03532v1",
+    "pdf_url": "https://arxiv.org/pdf/2205.03532v1",
+    "version": "v1",
+    "pages": 21,
+    "bytes": 7939726,
+    "sha256": "3ed5068251c0eaef46fc394cbf8d0482a027dc22ee0dfa1067929ca90b9ff8b6"
+  },
+  {
+    "id": "P47",
+    "title": "IndustReal: Transferring Contact-Rich Assembly Tasks from Simulation to Reality",
+    "source_url": "https://arxiv.org/abs/2305.17110v1",
+    "pdf_url": "https://arxiv.org/pdf/2305.17110v1",
+    "version": "v1",
+    "pages": 20,
+    "bytes": 9152172,
+    "sha256": "cb84773e54def381b301c07ec8907aeaa5fa7a2d0418beadabbd782772103954"
+  },
+  {
+    "id": "P48",
+    "title": "Learning the Contact Manifold for Accurate Pose Estimation During Peg-in-Hole Insertion of Complex Geometries",
+    "source_url": "https://arxiv.org/abs/2505.19215v1",
+    "pdf_url": "https://arxiv.org/pdf/2505.19215v1",
+    "version": "v1",
+    "pages": 5,
+    "bytes": 6399276,
+    "sha256": "f64cedfed7c661ce1218ef027c39b099ae2850f22bddda8bf6052a5c91e579b0"
+  },
+  {
+    "id": "P49",
+    "title": "Vision-Force Admittance Learning for Peg Insertion into a Movable Hole",
+    "source_url": "https://arxiv.org/abs/2609.14133v1",
+    "pdf_url": "https://arxiv.org/pdf/2609.14133v1",
+    "version": "v1",
+    "pages": 8,
+    "bytes": 1368342,
+    "sha256": "676d81f9ad835709e16040e18517e0fbe8bc18da65c991670840d2e3cea97c5d"
+  },
+  {
+    "id": "P50",
+    "title": "Potential-Field Action Representation for Reinforcement Learning in Contact-Rich Manipulation",
+    "source_url": "https://arxiv.org/abs/2609.21609v1",
+    "pdf_url": "https://arxiv.org/pdf/2609.21609v1",
+    "version": "v1",
+    "pages": 8,
+    "bytes": 2718311,
+    "sha256": "d3653f3435babc473957d4769f3cd1a2ac71c41c21d097226a40ef9a7ee3ad27"
+  }
+]

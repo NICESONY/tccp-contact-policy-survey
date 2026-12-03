@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>P07 · Flow with the Force Field</title>
+  <style>
+    html { background: #fff; color: #111; }
+    body {
+      max-width: 900px;
+      margin: 40px auto;
+      padding: 0 24px 64px;
+      background: #fff;
+      color: #111;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Noto Sans KR", Arial, sans-serif;
+      font-size: 17px;
+      line-height: 1.75;
+    }
+    h1 { margin: 0 0 1.2em; font-size: 2.2em; line-height: 1.25; }
+    h2 {
+      margin: 2.8em 0 0.8em;
+      padding-top: 1.35em;
+      border-top: 1px solid #c9c9c9;
+      font-size: 1.65em;
+      line-height: 1.35;
+    }
+    h1 + h2 { margin-top: 2.2em; }
+    h3 { margin: 1.8em 0 0.6em; font-size: 1.25em; line-height: 1.4; }
+    p { margin: 0.8em 0; }
+    ul, ol { margin: 0.8em 0; padding-left: 1.6em; }
+    li { margin: 0.25em 0; }
+    blockquote {
+      margin: 1.2em 0;
+      padding-left: 1em;
+      border-left: 4px solid #bbb;
+    }
+    table { width: 100%; border-collapse: collapse; margin: 1.2em 0; }
+    th, td { padding: 0.55em 0.7em; border: 1px solid #bbb; text-align: left; vertical-align: top; }
+    code { font-family: ui-monospace, SFMono-Regular, Consolas, monospace; }
+    .equation { margin: 1.2em 0; text-align: center; font-family: Georgia, serif; }
+    .source-note {
+      margin: -0.35em 0 2.2em;
+      padding: 0.85em 1em;
+      background: #f6f7f8;
+      border-left: 3px solid #6b7280;
+      color: #3f4650;
+      font-size: 0.92em;
+    }
+    .source-note a { color: #1d4ed8; }
+  </style>
+</head>
+<body>
+  <article>
+<h1>P07. Flow with the Force Field: Learning 3D Compliant Flow Matching Policies from Force and Demonstration-Guided Simulation Data</h1>
+<div class="source-note"><p>Li, Tianyu; Li, Yihan; Zhang, Zizhe; Figueroa, Nadia</p>
+<p>2025년 (arXiv 최초 공개) · v3 · PDF 8쪽 · 접촉 제어와 행동 표현</p>
+<p><a href="https://arxiv.org/abs/2510.02738v3">공식 원문·서지</a> · <a href="https://arxiv.org/pdf/2510.02738v3">원문 PDF 열기</a> · <a href="https://arxiv.org/pdf/2510.02738v3">공식 PDF 열기</a></p>
+<p>정리일 2026-12-03 · 독해 범위: 1차 HTML III-B/C, V; 3차 동일 v3 PDF 보존</p></div>
+<blockquote><p>FM과 접촉 제어의 결합이라는 측면에서 가까운 비교다. 파지 전이와 sim-to-real은 각각 별도 실험으로 판별해야 한다.</p></blockquote>
+<h2>1. 방법</h2><p>점군·EE pose·힘을 조건으로 reference pose, virtual pose와 compliance gain을 flow matching으로 생성하고 state vector field와 damping 기반 impedance로 실행한다.</p>
+<h2>2. 실험에서 확인한 범위</h2><p>시뮬레이션 시연·힘 정보와 실제 배포를 연결하는 정책 구성이다. 학습 출력과 compliant rollout을 함께 설계한다.</p>
+<h2>3. 한계와 해석의 경계</h2><p>수정된 rollout이 passivity를 깨뜨릴 수 있다고 원문에서 설명한다. TCCP의 제어기가 이 방법과 동일하거나 전체 시스템이 무조건 수동적이라는 해석은 부적절하다.</p>
+<h2>4. TCCP 조사에서의 위치</h2><p>FM과 접촉 제어의 결합이라는 측면에서 가까운 비교다. 파지 전이와 sim-to-real은 각각 별도 실험으로 판별해야 한다.</p>
+<p>독해 우선순위: 핵심. 이 표시는 조사 목적에 따른 판단이며 논문의 품질 순위가 아니다.</p>
+<h2>5. 독해 위치와 출처</h2><p>기존 HTML 본문의 절 단위 독해. PDF는 같은 연구의 원문 보관용이며 새 page 단위 정독으로 기록하지 않았다.</p><p><a href="https://arxiv.org/html/2510.02738v3">기존 독해에 사용한 원문 HTML</a>. 절 위치는 위 독해 범위에 표시했다.</p>
+<p>방법·평가 요약은 원문의 보고이고, TCCP 관련성 및 명시한 범위 해석은 조사자의 판단이다. 전 페이지 정독·실험 재현을 의미하지 않는다.</p><p>arXiv 공개본의 서지다. 이 페이지는 학회 채택 여부를 별도로 추정하지 않는다.</p>
+<p><a href="https://arxiv.org/pdf/2510.02738v3">공개 PDF 출처</a> · <a href="../download_manifest.json">수집 URL·파일 hash 기록</a> · <a href="../readings/P07.md">한국어 Markdown 독해 기록</a></p>
+<p><a href="../papers.html">50편 목록</a> · <a href="../index.html">종합 리뷰</a> · <a href="../tccp.html">TCCP 원자료 검증</a></p>
+</article>
+</body>
+</html>

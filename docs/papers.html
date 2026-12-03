@@ -1,0 +1,130 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>TCCP 관련 문헌 50편</title>
+  <style>
+    html { background: #fff; color: #111; }
+    body {
+      max-width: 900px;
+      margin: 40px auto;
+      padding: 0 24px 64px;
+      background: #fff;
+      color: #111;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Noto Sans KR", Arial, sans-serif;
+      font-size: 17px;
+      line-height: 1.75;
+    }
+    h1 { margin: 0 0 1.2em; font-size: 2.2em; line-height: 1.25; }
+    h2 {
+      margin: 2.8em 0 0.8em;
+      padding-top: 1.35em;
+      border-top: 1px solid #c9c9c9;
+      font-size: 1.65em;
+      line-height: 1.35;
+    }
+    h1 + h2 { margin-top: 2.2em; }
+    h3 { margin: 1.8em 0 0.6em; font-size: 1.25em; line-height: 1.4; }
+    p { margin: 0.8em 0; }
+    ul, ol { margin: 0.8em 0; padding-left: 1.6em; }
+    li { margin: 0.25em 0; }
+    blockquote {
+      margin: 1.2em 0;
+      padding-left: 1em;
+      border-left: 4px solid #bbb;
+    }
+    table { width: 100%; border-collapse: collapse; margin: 1.2em 0; }
+    th, td { padding: 0.55em 0.7em; border: 1px solid #bbb; text-align: left; vertical-align: top; }
+    code { font-family: ui-monospace, SFMono-Regular, Consolas, monospace; }
+    .equation { margin: 1.2em 0; text-align: center; font-family: Georgia, serif; }
+    .source-note {
+      margin: -0.35em 0 2.2em;
+      padding: 0.85em 1em;
+      background: #f6f7f8;
+      border-left: 3px solid #6b7280;
+      color: #3f4650;
+      font-size: 0.92em;
+    }
+    .source-note a { color: #1d4ed8; }
+  </style>
+</head>
+<body>
+  <article>
+<h1>TCCP 관련 문헌 50편</h1>
+<div class="source-note"><p>2026-12-03 · 50편의 공식 PDF 링크와 한국어 독해 기록. 본문은 <a href="index.html">종합 리뷰</a>에서 읽을 수 있다. PDF 총 755쪽을 확보했으며 방법·실험·한계를 선별 독해했다. 각 논문의 실제 독해 범위와 원문 위치는 상세 페이지에 표시했다. TCCP는 초록만 확보한 별도 대상이므로 이 50편에 포함하지 않았다.</p><p>연도는 arXiv 최초 공개 또는 비-arXiv 논문의 출판 서지 기준이다. 목록은 조사자가 붙인 주제 분류이며 순위가 아니다. 페이지 내 찾기(Ctrl+F)로 제목·약어를 찾을 수 있다.</p><p>웹 공개본의 PDF 링크는 저자·기관·arXiv의 공식 제공처로 연결된다. 내려받은 PDF 사본은 별도의 로컬 연구 아카이브에 보관했다.</p></div>
+<blockquote><p>논문 이름뿐 아니라 무엇을 관측하고, 무엇을 행동으로 내며, 어떤 조건에서 검증했는지 비교한다.</p></blockquote>
+<h2>1. 도구 기능점과 작업 관계 — 5편</h2><table><thead><tr><th>번호·연도</th><th>논문과 독해 기록</th></tr></thead><tbody>
+<tr><td>P01<br>2021</td><td><a href="papers/P01.html"><strong>kPAM 2.0</strong> — kPAM 2.0: Feedback Control for Category-Level Robotic Manipulation</a><p>TCCP의 가장 직접적인 개념 선행 비교다. 기능점에서 관측·행동·wrench를 통일하는 구성의 최초성보다 학습과 파지 전이의 추가 효과를 물어야 한다.</p><p><a href="https://groups.csail.mit.edu/robotics-center/public_papers/Gao20b.pdf">PDF</a> · <a href="https://groups.csail.mit.edu/robotics-center/public_papers/Gao20b.pdf">공식 원문</a> · 핵심 독해</p></td></tr>
+<tr><td>P03<br>2024</td><td><a href="papers/P03.html"><strong>Oriented Affordance Frames</strong> — Learning from 10 Demos: Generalisable and Sample-Efficient Policy Learning with Oriented Affordance Frames</a><p>‘어느 기능 부위를 기준으로 볼 것인가’를 비교한다. TCCP의 frame 추정과 접촉 부위 선택을 분리하는 데 적합하다.</p><p><a href="https://arxiv.org/pdf/2410.12124v2">PDF</a> · <a href="https://arxiv.org/pdf/2410.12124v2">공식 원문</a> · 핵심 독해</p></td></tr>
+<tr><td>P19<br>2019</td><td><a href="papers/P19.html"><strong>kPAM</strong> — kPAM: KeyPoint Affordances for Category-Level Robotic Manipulation</a><p>도구 좌표를 정하기 전에 어떤 기능적 관계를 보존해야 하는지 묻게 한다. 물체 중심·의미점·실제 접촉점은 서로 대체 가능한 기준이 아니다.</p><p><a href="https://arxiv.org/pdf/1903.06684v2">PDF</a> · <a href="https://arxiv.org/pdf/1903.06684v2">공식 원문</a> · 기반 독해</p></td></tr>
+<tr><td>P20<br>2019</td><td><a href="papers/P20.html"><strong>KETO</strong> — KETO: Learning Keypoint Representations for Tool Manipulation</a><p>도구를 어디서 잡고 어디로 힘을 전달할지 구분하는 간결한 표현이다. 힘의 방향을 나타내는 keypoint와 측정된 full wrench의 학습·제어는 별개다.</p><p><a href="https://arxiv.org/pdf/1910.11977v2">PDF</a> · <a href="https://arxiv.org/pdf/1910.11977v2">공식 원문</a> · 비교 독해</p></td></tr>
+<tr><td>P21<br>2021</td><td><a href="papers/P21.html"><strong>TRI-STAR</strong> — Rapidly Learning Generalizable and Robot-Agnostic Tool-Use Skills for a Wide Range of Tasks</a><p>tool 중심 전이는 TCCP 이전부터 폭넓게 연구됐다. 그중 접촉 물리를 다루지 않는 부분이 어디인지 구체적으로 비교할 수 있다.</p><p><a href="https://scazlab.yale.edu/sites/default/files/files/Rapidly_Learning_FRONTIERS21.pdf">PDF</a> · <a href="https://scazlab.yale.edu/sites/default/files/files/Rapidly_Learning_FRONTIERS21.pdf">공식 원문</a> · 비교 독해</p></td></tr>
+</tbody></table>
+<h2>2. 기하 표현과 좌표 정합 — 7편</h2><table><thead><tr><th>번호·연도</th><th>논문과 독해 기록</th></tr></thead><tbody>
+<tr><td>P02<br>2025</td><td><a href="papers/P02.html"><strong>Canonical Policy</strong> — Canonical Policy: Learning Canonical 3D Representation for SE(3)-Equivariant Policy</a><p>도구 frame에 특유한 이득을 단순 canonicalization의 이득과 분리할 baseline이다. 힘 정보를 추가한 비교형은 원논문과 구별해서 명명해야 한다.</p><p><a href="https://arxiv.org/pdf/2505.18474v2">PDF</a> · <a href="https://arxiv.org/pdf/2505.18474v2">공식 원문</a> · 핵심 독해</p></td></tr>
+<tr><td>P08<br>2024</td><td><a href="papers/P08.html"><strong>EquiBot</strong> — EquiBot: SIM(3)-Equivariant Diffusion Policy for Generalizable and Data Efficient Learning</a><p>학습 모델의 대칭성이라는 비교 축을 제공한다. TCCP 평가에는 tool–wrist 관계 변화와 wrench 기준점 이동을 추가로 정의해야 한다.</p><p><a href="https://arxiv.org/pdf/2407.01479v2">PDF</a> · <a href="https://arxiv.org/pdf/2407.01479v2">공식 원문</a> · 비교 독해</p></td></tr>
+<tr><td>P18<br>2026</td><td><a href="papers/P18.html"><strong>Spatially Conditioned Diffusion Policy</strong> — Spatially Conditioned Diffusion Policy: Learning Precise and Robust Manipulation with a Single RGB Camera</a><p>같은 연구실이라는 이유보다 이 명시적 가정 때문에 TCCP와 연결된다. EE query를 tool 기능점 query로 바꾸는 실험은 후속 가설이며, 이미 통합됐다는 근거는 없다.</p><p><a href="https://arxiv.org/pdf/2606.14535v2">PDF</a> · <a href="https://arxiv.org/pdf/2606.14535v2">공식 원문</a> · 핵심 독해</p></td></tr>
+<tr><td>P30<br>2021</td><td><a href="papers/P30.html"><strong>Neural Descriptor Fields</strong> — Neural Descriptor Fields: SE(3)-Equivariant Object Representations for Manipulation</a><p>도구 원점을 단순한 점군 중심으로 잡는 대신 기능적으로 대응하는 pose를 찾는 대안이다. 다만 descriptor 정렬만으로 wrench 기준점·접촉 동역학이 맞춰진다는 근거는 없다.</p><p><a href="https://arxiv.org/pdf/2112.05124v1">PDF</a> · <a href="https://arxiv.org/pdf/2112.05124v1">공식 원문</a> · 비교 독해</p></td></tr>
+<tr><td>P31<br>2022</td><td><a href="papers/P31.html"><strong>Relational NDF</strong> — SE(3)-Equivariant Relational Rearrangement with Neural Descriptor Fields</a><p>도구 자체 좌표뿐 아니라 도구와 작업 대상 사이의 관계를 함께 표현해야 하는지 검토하는 비교군이다. TCCP의 파지 변화와 별개의 일반화 축을 제공한다.</p><p><a href="https://arxiv.org/pdf/2211.09786v1">PDF</a> · <a href="https://arxiv.org/pdf/2211.09786v1">공식 원문</a> · 비교 독해</p></td></tr>
+<tr><td>P32<br>2022</td><td><a href="papers/P32.html"><strong>TAX-Pose</strong> — TAX-Pose: Task-Specific Cross-Pose Estimation for Robot Manipulation</a><p>도구 pose 추정과 목표 관계 예측을 분리하는 설계의 대안이다. wrench·compliance를 다루는 접촉 정책과 동일한 비교 항목으로 취급해서는 안 된다.</p><p><a href="https://arxiv.org/pdf/2211.09325v3">PDF</a> · <a href="https://arxiv.org/pdf/2211.09325v3">공식 원문</a> · 비교 독해</p></td></tr>
+<tr><td>P33<br>2022</td><td><a href="papers/P33.html"><strong>SE(3)-DiffusionFields</strong> — SE(3)-DiffusionFields: Learning smooth cost functions for joint grasp and motion optimization through diffusion</a><p>파지가 달라져도 같은 tool action을 낼 수 있다는 표현 문제와, 그 파지에서 충돌 없이 실행 가능한지의 계획 문제를 구분하게 해준다.</p><p><a href="https://arxiv.org/pdf/2209.03855v4">PDF</a> · <a href="https://arxiv.org/pdf/2209.03855v4">공식 원문</a> · 기반 독해</p></td></tr>
+</tbody></table>
+<h2>3. 작업 frame·불변량·접촉 추정 — 6편</h2><table><thead><tr><th>번호·연도</th><th>논문과 독해 기록</th></tr></thead><tbody>
+<tr><td>P09<br>2016</td><td><a href="papers/P09.html"><strong>Task-Parameterized Movement Learning</strong> — A Tutorial on Task-Parameterized Movement Learning and Retrieval</a><p>좋은 task frame을 고르는 발상 자체가 오래된 계보임을 보여준다. TCCP의 기여 문장을 좁히는 배경 문헌이다.</p><p><a href="https://publications.idiap.ch/attachments/papers/2016/Calinon_JIST_2015.pdf">PDF</a> · <a href="https://publications.idiap.ch/attachments/papers/2016/Calinon_JIST_2015.pdf">공식 원문</a> · 기반 독해</p></td></tr>
+<tr><td>P10<br>2023</td><td><a href="papers/P10.html"><strong>Screw Invariant Descriptors</strong> — Invariant Descriptors of Motion and Force Trajectories for Interpreting Object Manipulation Tasks in Contact</a><p>TCCP와 같은 실행 가능한 정책 표현과 불변한 분석 descriptor를 구별한다. power·기준점 이동을 확인하는 수학적 배경이다.</p><p><a href="https://arxiv.org/pdf/2306.10926v2">PDF</a> · <a href="https://arxiv.org/pdf/2306.10926v2">공식 원문</a> · 기반 독해</p></td></tr>
+<tr><td>P12<br>2024</td><td><a href="papers/P12.html"><strong>Optimal Task Frame</strong> — Automatic Derivation of an Optimal Task Frame for Learning and Controlling Contact-Rich Tasks</a><p>TCCP의 기하 원점이 좋은 제어 원점인지 비교할 직접 선행 연구다. 원점·축·controller의 효과를 따로 분리해야 한다.</p><p><a href="https://arxiv.org/pdf/2404.01900v3">PDF</a> · <a href="https://arxiv.org/pdf/2404.01900v3">공식 원문</a> · 핵심 독해</p></td></tr>
+<tr><td>P13<br>2026</td><td><a href="papers/P13.html"><strong>Kinematic Adaptation</strong> — Force/Torque-Based Kinematic Adaptation for Robotic Manipulation Tasks</a><p>시각적 frame 추정의 보완 대안이다. oracle offset에서도 실패하는 경우에는 상태 추정이 아닌 접촉 제어·파지 안정성을 먼저 확인해야 한다.</p><p><a href="https://arxiv.org/pdf/2608.21592v1">PDF</a> · <a href="https://arxiv.org/pdf/2608.21592v1">공식 원문</a> · 비교 독해</p></td></tr>
+<tr><td>P22<br>2025</td><td><a href="papers/P22.html"><strong>Interaction Identification / ReFrameId</strong> — Identifying Physical Interactions in Contact-Based Robot Manipulation for Learning from Demonstration</a><p>원점과 접촉 모드를 함께 다루는 직접 비교 대상이다. 최소 ‘총 power’를 구한다기보다 표현에 따른 축별 성분의 구조를 이용한다는 점이 중요하다.</p><p><a href="https://ris.utwente.nl/ws/portalfiles/portal/509614706/adv_robot_res_-_2025_-_Overbeek_-_Identifying_Physical_Interactions_in_Contact_Based_Robot_Manipulation_for_Learning_from.pdf">PDF</a> · <a href="https://ris.utwente.nl/ws/portalfiles/portal/509614706/adv_robot_res_-_2025_-_Overbeek_-_Identifying_Physical_Interactions_in_Contact_Based_Robot_Manipulation_for_Learning_from.pdf">공식 원문</a> · 핵심 독해</p></td></tr>
+<tr><td>P48<br>2025</td><td><a href="papers/P48.html"><strong>Contact Manifold</strong> — Learning the Contact Manifold for Accurate Pose Estimation During Peg-in-Hole Insertion of Complex Geometries</a><p>가려진 도구·접촉 위치를 시각만으로 추정하기 어려울 때, 힘을 binary contact 신호로 쓰는 대안이다. 파지별 tool offset의 식별 가능성 실험을 설계할 때 참고할 수 있다.</p><p><a href="https://arxiv.org/pdf/2505.19215v1">PDF</a> · <a href="https://arxiv.org/pdf/2505.19215v1">공식 원문</a> · 비교 독해</p></td></tr>
+</tbody></table>
+<h2>4. 파지와 실행 가능성 — 2편</h2><table><thead><tr><th>번호·연도</th><th>논문과 독해 기록</th></tr></thead><tbody>
+<tr><td>P11<br>2019</td><td><a href="papers/P11.html"><strong>Force-and-Motion Constrained Planning</strong> — Force-and-Motion Constrained Planning for Tool Use</a><p>같은 tool 목표도 파지마다 실제 실행 가능성이 달라진다. TCCP 성공률의 분모에서 물리적으로 불가능한 파지를 별도 표시할 이유를 제공한다.</p><p><a href="https://lis.csail.mit.edu/pubs/holladay-iros19.pdf">PDF</a> · <a href="https://lis.csail.mit.edu/pubs/holladay-iros19.pdf">공식 원문</a> · 핵심 독해</p></td></tr>
+<tr><td>P14<br>2025</td><td><a href="papers/P14.html"><strong>Physics-Conditioned Grasping</strong> — Physics-Conditioned Grasping for Stable Tool Use</a><p>모든 파지에 불변인 정책보다 실행 가능한 파지에서의 전이라는 문제 정의를 지지한다. grasp selection과 policy representation의 기여를 분리한다.</p><p><a href="https://arxiv.org/pdf/2505.01399v3">PDF</a> · <a href="https://arxiv.org/pdf/2505.01399v3">공식 원문</a> · 비교 독해</p></td></tr>
+</tbody></table>
+<h2>5. 접촉 제어와 행동 표현 — 9편</h2><table><thead><tr><th>번호·연도</th><th>논문과 독해 기록</th></tr></thead><tbody>
+<tr><td>P05<br>2026</td><td><a href="papers/P05.html"><strong>Force Policy</strong> — Force Policy: Learning Hybrid Force-Position Control Policy under Interaction Frame for Contact-Rich Manipulation</a><p>tool geometry frame과 접촉 축의 관계를 비교한다. 원점 선택은 P12/P22와, 방향 선택은 이 연구와 따로 대조하는 것이 타당하다.</p><p><a href="https://arxiv.org/pdf/2602.22088v2">PDF</a> · <a href="https://arxiv.org/pdf/2602.22088v2">공식 원문</a> · 핵심 독해</p></td></tr>
+<tr><td>P06<br>2024</td><td><a href="papers/P06.html"><strong>Adaptive Compliance Policy</strong> — Adaptive Compliance Policy: Learning Approximate Compliance for Diffusion Guided Control</a><p>TCCP가 무엇을 행동 label로 사용하는지 확인할 때 중요하다. 같은 원점이라도 virtual target과 gain이 다르면 물리적 접촉 동작은 달라진다.</p><p><a href="https://arxiv.org/pdf/2410.09309v2">PDF</a> · <a href="https://arxiv.org/pdf/2410.09309v2">공식 원문</a> · 핵심 독해</p></td></tr>
+<tr><td>P07<br>2025</td><td><a href="papers/P07.html"><strong>Flow with the Force Field</strong> — Flow with the Force Field: Learning 3D Compliant Flow Matching Policies from Force and Demonstration-Guided Simulation Data</a><p>FM과 접촉 제어의 결합이라는 측면에서 가까운 비교다. 파지 전이와 sim-to-real은 각각 별도 실험으로 판별해야 한다.</p><p><a href="https://arxiv.org/pdf/2510.02738v3">PDF</a> · <a href="https://arxiv.org/pdf/2510.02738v3">공식 원문</a> · 핵심 독해</p></td></tr>
+<tr><td>P23<br>2019</td><td><a href="papers/P23.html"><strong>VICES</strong> — Variable Impedance Control in End-Effector Space: An Action Space for Reinforcement Learning in Contact-Rich Tasks</a><p>TCCP의 학습 action과 하위 실행을 분리할 고전적 기준선이다. ‘같은 모델’이어도 action space가 어떤 물리적 controller를 호출하는지 함께 맞춰야 한다.</p><p><a href="https://arxiv.org/pdf/1906.08880v2">PDF</a> · <a href="https://arxiv.org/pdf/1906.08880v2">공식 원문</a> · 핵심 독해</p></td></tr>
+<tr><td>P24<br>2019</td><td><a href="papers/P24.html"><strong>Learning Variable Impedance</strong> — Learning Variable Impedance Control for Contact Sensitive Tasks</a><p>정책의 표현 변경이 exploration과 controller 양쪽을 바꿀 수 있다는 반례다. TCCP 비교에서도 gain과 실행 대역폭을 통제해야 한다.</p><p><a href="https://arxiv.org/pdf/1907.07500v2">PDF</a> · <a href="https://arxiv.org/pdf/1907.07500v2">공식 원문</a> · 비교 독해</p></td></tr>
+<tr><td>P44<br>2015</td><td><a href="papers/P44.html"><strong>Guided Policy Search for Contact</strong> — Learning Contact-Rich Manipulation Skills with Guided Policy Search</a><p>물체 기준 목표와 학습 feedback을 결합하는 오래된 계열을 확인할 기반이다. TCCP의 기여는 &#x27;물체 관련 좌표를 처음 사용&#x27;했다는 주장보다 현대의 관측·행동·wrench·실행을 어떻게 맞추는지에 있어야 한다.</p><p><a href="https://arxiv.org/pdf/1501.05611v2">PDF</a> · <a href="https://arxiv.org/pdf/1501.05611v2">공식 원문</a> · 기반 독해</p></td></tr>
+<tr><td>P45<br>2018</td><td><a href="papers/P45.html"><strong>Residual Reinforcement Learning</strong> — Residual Reinforcement Learning for Robot Control</a><p>도구 기준 정책과 classical compliance를 결합한 뒤 남는 오차를 학습하는 후속 설계 후보다. 비교 시 residual 학습을 위한 추가 상호작용 비용을 반드시 포함해야 한다.</p><p><a href="https://arxiv.org/pdf/1812.03201v2">PDF</a> · <a href="https://arxiv.org/pdf/1812.03201v2">공식 원문</a> · 기반 독해</p></td></tr>
+<tr><td>P49<br>2026</td><td><a href="papers/P49.html"><strong>Vision-Force Admittance Learning</strong> — Vision-Force Admittance Learning for Peg Insertion into a Movable Hole</a><p>고정된 도구 frame과 시간에 따라 움직이는 contact/task frame을 구분하는 비교다. TCCP 후속 실험에서는 움직이는 접촉 대상, 지연, 접촉 진입 실패까지 포함한 성능을 따로 보고할 수 있다.</p><p><a href="https://arxiv.org/pdf/2609.14133v1">PDF</a> · <a href="https://arxiv.org/pdf/2609.14133v1">공식 원문</a> · 비교 독해</p></td></tr>
+<tr><td>P50<br>2026</td><td><a href="papers/P50.html"><strong>Potential-Field Action / PA-RL</strong> — Potential-Field Action Representation for Reinforcement Learning in Contact-Rich Manipulation</a><p>tool frame을 어디에 둘지와 policy가 무엇을 출력할지를 독립적인 설계 축으로 볼 수 있다. TCCP의 도구 trajectory와 tool-frame field parameter를 비교하는 후속 아이디어이며 아직 검증된 조합은 아니다.</p><p><a href="https://arxiv.org/pdf/2609.21609v1">PDF</a> · <a href="https://arxiv.org/pdf/2609.21609v1">공식 원문</a> · 비교 독해</p></td></tr>
+</tbody></table>
+<h2>6. 힘을 사용하는 학습 정책 — 5편</h2><table><thead><tr><th>번호·연도</th><th>논문과 독해 기록</th></tr></thead><tbody>
+<tr><td>P25<br>2024</td><td><a href="papers/P25.html"><strong>FoAR</strong> — FoAR: Force-Aware Reactive Policy for Contact-Rich Robotic Manipulation</a><p>힘 관측을 추가하는 이득과 도구 기준으로 힘을 변환하는 이득을 분리할 baseline이다. contact predictor가 있다고 full wrench 제어 정책은 아니다.</p><p><a href="https://arxiv.org/pdf/2411.15753v2">PDF</a> · <a href="https://arxiv.org/pdf/2411.15753v2">공식 원문</a> · 핵심 독해</p></td></tr>
+<tr><td>P26<br>2025</td><td><a href="papers/P26.html"><strong>ForceVLA</strong> — ForceVLA: Enhancing VLA Models with a Force-aware MoE for Contact-rich Manipulation</a><p>TCCP를 일반 force-conditioned policy와 비교할 근거다. 입력 modality와 controller를 고정한 뒤 frame 정렬의 추가 효과를 따져야 한다.</p><p><a href="https://arxiv.org/pdf/2505.22159v3">PDF</a> · <a href="https://arxiv.org/pdf/2505.22159v3">공식 원문</a> · 비교 독해</p></td></tr>
+<tr><td>P27<br>2026</td><td><a href="papers/P27.html"><strong>Wrench-ACT</strong> — Wrench-ACT: Enhancing Robot Policies for Contact Rich Behavior Using Direct Wrench Control</a><p>TCCP의 행동이 도구 pose인지 wrench인지 구별해야 할 이유를 보여준다. 데이터 수집 인터페이스와 action representation을 함께 통제하는 실험이 유용하다.</p><p><a href="https://arxiv.org/pdf/2609.37552v1">PDF</a> · <a href="https://arxiv.org/pdf/2609.37552v1">공식 원문</a> · 핵심 독해</p></td></tr>
+<tr><td>P28<br>2026</td><td><a href="papers/P28.html"><strong>ForceDelta-VLA</strong> — ForceDelta-VLA: Distilling Force-Conditioned Action Corrections for Contact-Rich Manipulation</a><p>tool frame 일관성과 별개로 action chunk 사이의 접촉 반응이 병목일 수 있다. 좌표 일반화와 시간적 반응성을 분리하는 비교다.</p><p><a href="https://arxiv.org/pdf/2609.18242v2">PDF</a> · <a href="https://arxiv.org/pdf/2609.18242v2">공식 원문</a> · 비교 독해</p></td></tr>
+<tr><td>P29<br>2026</td><td><a href="papers/P29.html"><strong>FACT</strong> — Demystifying When and Why VLAs Fail in Contact-Rich Tasks and How to Fix Them</a><p>TCCP의 좋은 결과가 정책 표현인지 실행 controller인지 구분하자는 주장에 다른 시스템의 구체적 사례를 더한다. 이것이 TCCP 실험의 결함을 증명하지는 않는다.</p><p><a href="https://arxiv.org/pdf/2608.01402v2">PDF</a> · <a href="https://arxiv.org/pdf/2608.01402v2">공식 원문</a> · 핵심 독해</p></td></tr>
+</tbody></table>
+<h2>7. 시연 수집과 행동 label — 5편</h2><table><thead><tr><th>번호·연도</th><th>논문과 독해 기록</th></tr></thead><tbody>
+<tr><td>P04<br>2025</td><td><a href="papers/P04.html"><strong>Tool-as-Interface</strong> — Tool-as-Interface: Learning Robot Policies from Observing Human Tool Use</a><p>TCCP와 공통인 tool action abstraction을 분리해 볼 문헌이다. 관측 좌표 변경과 사람–로봇 시연 전이는 서로 다른 평가 축이다.</p><p><a href="https://arxiv.org/pdf/2504.04612v2">PDF</a> · <a href="https://arxiv.org/pdf/2504.04612v2">공식 원문</a> · 핵심 독해</p></td></tr>
+<tr><td>P16<br>2024</td><td><a href="papers/P16.html"><strong>ForceMimic</strong> — ForceMimic: Force-Centric Imitation Learning with Force-Motion Capture System for Contact-Rich Manipulation</a><p>TCCP 확장의 시연 수집·명령 인터페이스 비교 문헌이다. 센서가 6축이라는 사실과 정책이 토크를 어떻게 실행하는지는 따로 확인해야 한다.</p><p><a href="https://arxiv.org/pdf/2410.07554v3">PDF</a> · <a href="https://arxiv.org/pdf/2410.07554v3">공식 원문</a> · 핵심 독해</p></td></tr>
+<tr><td>P17<br>2026</td><td><a href="papers/P17.html"><strong>Mind the Gap</strong> — Mind the Gap: Rethinking I/O Design for Contact-Rich Visuomotor Policy Learning</a><p>TCCP의 action label이 실제 궤적인지 virtual target인지 확인하는 핵심 비교다. 좌표를 맞추어도 명령의 의미가 다르면 동일 정책 문제가 아니다.</p><p><a href="https://arxiv.org/pdf/2602.08776v2">PDF</a> · <a href="https://arxiv.org/pdf/2602.08776v2">공식 원문</a> · 핵심 독해</p></td></tr>
+<tr><td>P36<br>2024</td><td><a href="papers/P36.html"><strong>Universal Manipulation Interface</strong> — Universal Manipulation Interface: In-The-Wild Robot Teaching Without In-The-Wild Robots</a><p>tool-centric 표현과 함께 고려할 데이터 인터페이스 연구다. 힘을 추가하는 ForceMimic·FARM 및 action label 문제를 다루는 Mind the Gap·BRIDGE를 연결해서 읽어야 한다.</p><p><a href="https://arxiv.org/pdf/2402.10329v3">PDF</a> · <a href="https://arxiv.org/pdf/2402.10329v3">공식 원문</a> · 비교 독해</p></td></tr>
+<tr><td>P42<br>2026</td><td><a href="papers/P42.html"><strong>BRIDGE</strong> — Bridging Handheld and Teleoperated Supervision for Contact-Rich Manipulation via State-Gated Experts</a><p>TCCP를 사람의 tool demonstration으로 확대할 때 가장 중요한 비교 축이다. 모든 데이터를 tool frame에 옮겨도 observed pose와 desired command의 의미 차이는 남는다. VLA-Touch의 BRIDGeR controller와 이름이 비슷하지만 다른 연구다.</p><p><a href="https://arxiv.org/pdf/2606.26603v2">PDF</a> · <a href="https://arxiv.org/pdf/2606.26603v2">공식 원문</a> · 핵심 독해</p></td></tr>
+</tbody></table>
+<h2>8. 촉각과 접촉 feedback — 6편</h2><table><thead><tr><th>번호·연도</th><th>논문과 독해 기록</th></tr></thead><tbody>
+<tr><td>P15<br>2022</td><td><a href="papers/P15.html"><strong>Safe Visuo-Tactile Insertion</strong> — Safe Self-Supervised Learning in Real of Visuo-Tactile Feedback Policies for Industrial Insertion</a><p>파지 차이를 불변 표현으로 흡수하지 않고 상태 추정·정렬로 줄이는 대안이다. 이런 단순 대안을 포함해야 새 표현의 필요성을 판단할 수 있다.</p><p><a href="https://arxiv.org/pdf/2210.01340v2">PDF</a> · <a href="https://arxiv.org/pdf/2210.01340v2">공식 원문</a> · 비교 독해</p></td></tr>
+<tr><td>P38<br>2023</td><td><a href="papers/P38.html"><strong>MimicTouch</strong> — MimicTouch: Leveraging Multi-modal Human Tactile Demonstrations for Contact-rich Manipulation</a><p>좌표 정합 이후에도 남는 센서 접촉·구동계 차이를 보여주는 사례다. TCCP가 실물로 확장될 때 residual adaptation의 필요성을 검토할 수 있다.</p><p><a href="https://arxiv.org/pdf/2310.16917v4">PDF</a> · <a href="https://arxiv.org/pdf/2310.16917v4">공식 원문</a> · 비교 독해</p></td></tr>
+<tr><td>P39<br>2025</td><td><a href="papers/P39.html"><strong>Reactive Diffusion Policy</strong> — Reactive Diffusion Policy: Slow-Fast Visual-Tactile Policy Learning for Contact-Rich Manipulation</a><p>TCCP가 짧은 action sequence를 실행하는 동안 새로운 접촉에 어떻게 반응할지 비교할 핵심 방법이다. tool frame 정합과 slow-fast 구조는 서로 보완적인 축이다.</p><p><a href="https://arxiv.org/pdf/2503.02881v3">PDF</a> · <a href="https://arxiv.org/pdf/2503.02881v3">공식 원문</a> · 핵심 독해</p></td></tr>
+<tr><td>P40<br>2025</td><td><a href="papers/P40.html"><strong>VLA-Touch</strong> — VLA-Touch: Enhancing Vision-Language-Action Models with Dual-Level Tactile Feedback</a><p>촉각을 의미 정보로 사용하는 것과 힘을 연속적으로 제어하는 것을 구분하는 사례다. TCCP에 VLA를 얹어도 접촉 loop의 속도와 기준점 문제는 별도로 해결해야 한다.</p><p><a href="https://arxiv.org/pdf/2507.17294v2">PDF</a> · <a href="https://arxiv.org/pdf/2507.17294v2">공식 원문</a> · 비교 독해</p></td></tr>
+<tr><td>P41<br>2025</td><td><a href="papers/P41.html"><strong>FARM</strong> — Tactile-Conditioned Diffusion Policy for Force-Aware Robotic Manipulation</a><p>파지 변화는 tool frame의 위치 변화뿐 아니라 미끄럼과 grasp force의 변화도 만든다. TCCP의 실물 후속 연구에서 grasp stability 관측을 별도 축으로 추가할 근거다.</p><p><a href="https://arxiv.org/pdf/2510.13324v1">PDF</a> · <a href="https://arxiv.org/pdf/2510.13324v1">공식 원문</a> · 비교 독해</p></td></tr>
+<tr><td>P43<br>2025</td><td><a href="papers/P43.html"><strong>PolyTouch</strong> — PolyTouch: A Robust Multi-Modal Tactile Sensor for Contact-rich Manipulation Using Tactile-Diffusion Policies</a><p>장시간 도구 사용에서는 좌표 추정뿐 아니라 손가락–도구 접촉 센서의 마모·지연도 중요하다. TCCP의 실물 확장에서 sensor hardware가 만드는 한계를 확인할 자료다.</p><p><a href="https://arxiv.org/pdf/2504.19341v1">PDF</a> · <a href="https://arxiv.org/pdf/2504.19341v1">공식 원문</a> · 비교 독해</p></td></tr>
+</tbody></table>
+<h2>9. 생성 정책과 3D backbone — 3편</h2><table><thead><tr><th>번호·연도</th><th>논문과 독해 기록</th></tr></thead><tbody>
+<tr><td>P34<br>2023</td><td><a href="papers/P34.html"><strong>Diffusion Policy</strong> — Diffusion Policy: Visuomotor Policy Learning via Action Diffusion</a><p>TCCP의 생성 모델과 좌표 선택 기여를 분리할 기본 정책이다. FM 대 diffusion만 바꾸는 실험보다 동일 backbone에서 표현·제어 조건을 맞추는 실험이 먼저다.</p><p><a href="https://arxiv.org/pdf/2303.04137v5">PDF</a> · <a href="https://arxiv.org/pdf/2303.04137v5">공식 원문</a> · 기반 독해</p></td></tr>
+<tr><td>P35<br>2024</td><td><a href="papers/P35.html"><strong>3D Diffusion Policy</strong> — 3D Diffusion Policy: Generalizable Visuomotor Policy Learning via Simple 3D Representations</a><p>점군 사용 자체의 이득을 통제할 backbone 비교군이다. DP3에 tool-frame 변환만 추가한 경우와 전체 TCCP 구성을 비교하면 기하 표현과 접촉 처리의 효과를 분리할 수 있다.</p><p><a href="https://arxiv.org/pdf/2403.03954v7">PDF</a> · <a href="https://arxiv.org/pdf/2403.03954v7">공식 원문</a> · 기반 독해</p></td></tr>
+<tr><td>P37<br>2024</td><td><a href="papers/P37.html"><strong>RISE</strong> — RISE: 3D Perception Makes Real-World Robot Imitation Simple and Effective</a><p>3D perception 기반 비교군이다. TCCP에 필요한 것이 point encoder인지, tool-frame action인지, 물리적으로 일관된 wrench/control인지 분리하는 데 쓸 수 있다.</p><p><a href="https://arxiv.org/pdf/2404.12281v3">PDF</a> · <a href="https://arxiv.org/pdf/2404.12281v3">공식 원문</a> · 기반 독해</p></td></tr>
+</tbody></table>
+<h2>10. 접촉 simulation과 실물 전이 — 2편</h2><table><thead><tr><th>번호·연도</th><th>논문과 독해 기록</th></tr></thead><tbody>
+<tr><td>P46<br>2022</td><td><a href="papers/P46.html"><strong>Factory</strong> — Factory: Fast Contact for Robotic Assembly</a><p>TCCP 재현 실험의 접촉 engine·controller 조건을 명시해야 하는 이유를 제공한다. 단순히 같은 simulator를 썼다는 정보만으로 force fidelity가 보장되지는 않는다.</p><p><a href="https://arxiv.org/pdf/2205.03532v1">PDF</a> · <a href="https://arxiv.org/pdf/2205.03532v1">공식 원문</a> · 비교 독해</p></td></tr>
+<tr><td>P47<br>2023</td><td><a href="papers/P47.html"><strong>IndustReal</strong> — IndustReal: Transferring Contact-Rich Assembly Tasks from Simulation to Reality</a><p>동일한 tool target도 현재 측정 state에 더할지 이전 desired state에 더할지에 따라 동작이 바뀐다. TCCP의 action label·실행 변환·controller 의미를 명확히 해야 한다는 직접적인 근거다. 같은 이름의 WACV dataset 논문과 구분했다.</p><p><a href="https://arxiv.org/pdf/2305.17110v1">PDF</a> · <a href="https://arxiv.org/pdf/2305.17110v1">공식 원문</a> · 핵심 독해</p></td></tr>
+</tbody></table>
+<p><a href="index.html">종합 리뷰</a> · <a href="references50.bib">BibTeX 50편</a> · <a href="library.json">통합 데이터</a></p>
+</article>
+</body>
+</html>

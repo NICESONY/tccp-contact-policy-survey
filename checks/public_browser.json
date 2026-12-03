@@ -1,0 +1,7 @@
+{
+  "ok": true,
+  "checks": 106,
+  "navigation_ok": true,
+  "sample_pdf": "https://groups.csail.mit.edu/robotics-center/public_papers/Gao20b.pdf",
+  "failures": []
+}

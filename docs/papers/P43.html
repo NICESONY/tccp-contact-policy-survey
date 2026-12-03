@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>P43 · PolyTouch</title>
+  <style>
+    html { background: #fff; color: #111; }
+    body {
+      max-width: 900px;
+      margin: 40px auto;
+      padding: 0 24px 64px;
+      background: #fff;
+      color: #111;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Noto Sans KR", Arial, sans-serif;
+      font-size: 17px;
+      line-height: 1.75;
+    }
+    h1 { margin: 0 0 1.2em; font-size: 2.2em; line-height: 1.25; }
+    h2 {
+      margin: 2.8em 0 0.8em;
+      padding-top: 1.35em;
+      border-top: 1px solid #c9c9c9;
+      font-size: 1.65em;
+      line-height: 1.35;
+    }
+    h1 + h2 { margin-top: 2.2em; }
+    h3 { margin: 1.8em 0 0.6em; font-size: 1.25em; line-height: 1.4; }
+    p { margin: 0.8em 0; }
+    ul, ol { margin: 0.8em 0; padding-left: 1.6em; }
+    li { margin: 0.25em 0; }
+    blockquote {
+      margin: 1.2em 0;
+      padding-left: 1em;
+      border-left: 4px solid #bbb;
+    }
+    table { width: 100%; border-collapse: collapse; margin: 1.2em 0; }
+    th, td { padding: 0.55em 0.7em; border: 1px solid #bbb; text-align: left; vertical-align: top; }
+    code { font-family: ui-monospace, SFMono-Regular, Consolas, monospace; }
+    .equation { margin: 1.2em 0; text-align: center; font-family: Georgia, serif; }
+    .source-note {
+      margin: -0.35em 0 2.2em;
+      padding: 0.85em 1em;
+      background: #f6f7f8;
+      border-left: 3px solid #6b7280;
+      color: #3f4650;
+      font-size: 0.92em;
+    }
+    .source-note a { color: #1d4ed8; }
+  </style>
+</head>
+<body>
+  <article>
+<h1>P43. PolyTouch: A Robust Multi-Modal Tactile Sensor for Contact-rich Manipulation Using Tactile-Diffusion Policies</h1>
+<div class="source-note"><p>Zhao, Jialiang; Kuppuswamy, Naveen; Feng, Siyuan; Burchfiel, Benjamin; Adelson, Edward</p>
+<p>2025년 (arXiv 최초 공개) · v1 · PDF 7쪽 · 촉각과 접촉 feedback</p>
+<p><a href="https://arxiv.org/abs/2504.19341v1">공식 원문·서지</a> · <a href="https://arxiv.org/pdf/2504.19341v1">원문 PDF 열기</a> · <a href="https://arxiv.org/pdf/2504.19341v1">공식 PDF 열기</a></p>
+<p>정리일 2026-12-03 · 독해 범위: PDF §III sensor, §IV policy, §V 평가·Table II, §VI 제한점 선별 독해</p></div>
+<blockquote><p>장시간 도구 사용에서는 좌표 추정뿐 아니라 손가락–도구 접촉 센서의 마모·지연도 중요하다. TCCP의 실물 확장에서 sensor hardware가 만드는 한계를 확인할 자료다.</p></blockquote>
+<h2>1. 방법</h2><p>PolyTouch는 촉각 영상·acoustic·주변 시각을 함께 얻는 finger sensor와 이를 사용하는 diffusion policy를 제안한다. tactile/vision/audio encoder의 특징을 cross-attention과 결합 모듈로 처리한다.</p>
+<h2>2. 실험에서 확인한 범위</h2><p>§III–V와 Table II를 확인했다. 접촉 마모 내구성 시험과 양팔의 wrench insertion, fruit sorting, egg cracking, egg serving을 평가한다. multi-modal 입력의 효과와 데이터 양에 따른 성능 차이를 제시한다.</p>
+<h2>3. 한계와 해석의 경계</h2><p>VHB 재료의 점성에 따른 hysteresis가 동적 접촉 반응을 늦추거나 모호하게 할 수 있다고 명시한다. 추가 modality의 효과는 데이터 양에도 의존한다. 한 내구성 시험의 시간을 모든 사용 조건의 수명으로 일반화할 수 없다.</p>
+<h2>4. TCCP 조사에서의 위치</h2><p>장시간 도구 사용에서는 좌표 추정뿐 아니라 손가락–도구 접촉 센서의 마모·지연도 중요하다. TCCP의 실물 확장에서 sensor hardware가 만드는 한계를 확인할 자료다.</p>
+<p>독해 우선순위: 비교. 이 표시는 조사 목적에 따른 판단이며 논문의 품질 순위가 아니다.</p>
+<h2>5. 독해 위치와 출처</h2><p><a href="https://arxiv.org/pdf/2504.19341v1#page=3">PDF p.3</a>, <a href="https://arxiv.org/pdf/2504.19341v1#page=4">PDF p.4</a>, <a href="https://arxiv.org/pdf/2504.19341v1#page=5">PDF p.5</a>, <a href="https://arxiv.org/pdf/2504.19341v1#page=6">PDF p.6</a></p>
+<p>방법·평가 요약은 원문의 보고이고, TCCP 관련성 및 명시한 범위 해석은 조사자의 판단이다. 전 페이지 정독·실험 재현을 의미하지 않는다.</p><p>arXiv 공개본의 서지다. 이 페이지는 학회 채택 여부를 별도로 추정하지 않는다.</p>
+<p><a href="https://arxiv.org/pdf/2504.19341v1">공개 PDF 출처</a> · <a href="../download_manifest.json">수집 URL·파일 hash 기록</a> · <a href="../readings/P43.md">한국어 Markdown 독해 기록</a></p>
+<p><a href="../papers.html">50편 목록</a> · <a href="../index.html">종합 리뷰</a> · <a href="../tccp.html">TCCP 원자료 검증</a></p>
+</article>
+</body>
+</html>

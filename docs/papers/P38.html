@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>P38 · MimicTouch</title>
+  <style>
+    html { background: #fff; color: #111; }
+    body {
+      max-width: 900px;
+      margin: 40px auto;
+      padding: 0 24px 64px;
+      background: #fff;
+      color: #111;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Noto Sans KR", Arial, sans-serif;
+      font-size: 17px;
+      line-height: 1.75;
+    }
+    h1 { margin: 0 0 1.2em; font-size: 2.2em; line-height: 1.25; }
+    h2 {
+      margin: 2.8em 0 0.8em;
+      padding-top: 1.35em;
+      border-top: 1px solid #c9c9c9;
+      font-size: 1.65em;
+      line-height: 1.35;
+    }
+    h1 + h2 { margin-top: 2.2em; }
+    h3 { margin: 1.8em 0 0.6em; font-size: 1.25em; line-height: 1.4; }
+    p { margin: 0.8em 0; }
+    ul, ol { margin: 0.8em 0; padding-left: 1.6em; }
+    li { margin: 0.25em 0; }
+    blockquote {
+      margin: 1.2em 0;
+      padding-left: 1em;
+      border-left: 4px solid #bbb;
+    }
+    table { width: 100%; border-collapse: collapse; margin: 1.2em 0; }
+    th, td { padding: 0.55em 0.7em; border: 1px solid #bbb; text-align: left; vertical-align: top; }
+    code { font-family: ui-monospace, SFMono-Regular, Consolas, monospace; }
+    .equation { margin: 1.2em 0; text-align: center; font-family: Georgia, serif; }
+    .source-note {
+      margin: -0.35em 0 2.2em;
+      padding: 0.85em 1em;
+      background: #f6f7f8;
+      border-left: 3px solid #6b7280;
+      color: #3f4650;
+      font-size: 0.92em;
+    }
+    .source-note a { color: #1d4ed8; }
+  </style>
+</head>
+<body>
+  <article>
+<h1>P38. MimicTouch: Leveraging Multi-modal Human Tactile Demonstrations for Contact-rich Manipulation</h1>
+<div class="source-note"><p>Yu, Kelin; Han, Yunhai; Wang, Qixian; Saxena, Vaibhav; Xu, Danfei; Zhao, Ye</p>
+<p>2023년 (arXiv 최초 공개) · v4 · PDF 22쪽 · 촉각과 접촉 feedback</p>
+<p><a href="https://arxiv.org/abs/2310.16917v4">공식 원문·서지</a> · <a href="https://arxiv.org/pdf/2310.16917v4">원문 PDF 열기</a> · <a href="https://arxiv.org/pdf/2310.16917v4">공식 PDF 열기</a></p>
+<p>정리일 2026-12-03 · 독해 범위: PDF §3 방법, §4 실험, §5 제한점 선별 독해</p></div>
+<blockquote><p>좌표 정합 이후에도 남는 센서 접촉·구동계 차이를 보여주는 사례다. TCCP가 실물로 확장될 때 residual adaptation의 필요성을 검토할 수 있다.</p></blockquote>
+<h2>1. 방법</h2><p>MimicTouch는 사람 손의 촉각·pose·audio 시연에서 표현과 비모수 imitation policy를 만들고, 실제 로봇의 residual RL로 사람–로봇 차이를 보정한다. 촉각 센서는 fingertip에, 접촉 microphone은 삽입 대상의 base에 둔다.</p>
+<h2>2. 실험에서 확인한 범위</h2><p>§3–4를 확인했다. Franka에서 접촉 삽입을 평가하고 물체·재료·기울기 등의 변화에 대한 전이를 조사한다. 정책은 6-DoF pose command를 출력하며 저수준 제어에 연결된다.</p>
+<h2>3. 한계와 해석의 경계</h2><p>저자는 embodiment gap을 줄이는 데 여전히 수 시간의 online refinement가 필요하며 task-specific이라고 명시한다. 사람의 촉각 시연만으로 무조건 바로 전이되는 결과가 아니다.</p>
+<h2>4. TCCP 조사에서의 위치</h2><p>좌표 정합 이후에도 남는 센서 접촉·구동계 차이를 보여주는 사례다. TCCP가 실물로 확장될 때 residual adaptation의 필요성을 검토할 수 있다.</p>
+<p>독해 우선순위: 비교. 이 표시는 조사 목적에 따른 판단이며 논문의 품질 순위가 아니다.</p>
+<h2>5. 독해 위치와 출처</h2><p><a href="https://arxiv.org/pdf/2310.16917v4#page=3">PDF p.3</a>, <a href="https://arxiv.org/pdf/2310.16917v4#page=4">PDF p.4</a>, <a href="https://arxiv.org/pdf/2310.16917v4#page=5">PDF p.5</a>, <a href="https://arxiv.org/pdf/2310.16917v4#page=8">PDF p.8</a></p>
+<p>방법·평가 요약은 원문의 보고이고, TCCP 관련성 및 명시한 범위 해석은 조사자의 판단이다. 전 페이지 정독·실험 재현을 의미하지 않는다.</p><p>arXiv 공개본의 서지다. 이 페이지는 학회 채택 여부를 별도로 추정하지 않는다.</p>
+<p><a href="https://arxiv.org/pdf/2310.16917v4">공개 PDF 출처</a> · <a href="../download_manifest.json">수집 URL·파일 hash 기록</a> · <a href="../readings/P38.md">한국어 Markdown 독해 기록</a></p>
+<p><a href="../papers.html">50편 목록</a> · <a href="../index.html">종합 리뷰</a> · <a href="../tccp.html">TCCP 원자료 검증</a></p>
+</article>
+</body>
+</html>

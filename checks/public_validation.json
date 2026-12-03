@@ -1,0 +1,13 @@
+{
+  "ok": true,
+  "errors": [],
+  "paper_count": 50,
+  "html_count": 53,
+  "local_links_checked": 371,
+  "official_pdf_linked_papers": 50,
+  "external_links": 279,
+  "css_sha256": "1001ae982a4d91559796b82dca60704aa80962118849ec5dbc173e224330181c",
+  "template_sha256": "a849b9c7cc0ef79cda2536bec8da11ee29293ba39da5bc9e73ffa28ee7f81f74",
+  "raw_pdf_files": 0,
+  "private_qa_files": 0
+}

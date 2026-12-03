@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>P46 · Factory</title>
+  <style>
+    html { background: #fff; color: #111; }
+    body {
+      max-width: 900px;
+      margin: 40px auto;
+      padding: 0 24px 64px;
+      background: #fff;
+      color: #111;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Noto Sans KR", Arial, sans-serif;
+      font-size: 17px;
+      line-height: 1.75;
+    }
+    h1 { margin: 0 0 1.2em; font-size: 2.2em; line-height: 1.25; }
+    h2 {
+      margin: 2.8em 0 0.8em;
+      padding-top: 1.35em;
+      border-top: 1px solid #c9c9c9;
+      font-size: 1.65em;
+      line-height: 1.35;
+    }
+    h1 + h2 { margin-top: 2.2em; }
+    h3 { margin: 1.8em 0 0.6em; font-size: 1.25em; line-height: 1.4; }
+    p { margin: 0.8em 0; }
+    ul, ol { margin: 0.8em 0; padding-left: 1.6em; }
+    li { margin: 0.25em 0; }
+    blockquote {
+      margin: 1.2em 0;
+      padding-left: 1em;
+      border-left: 4px solid #bbb;
+    }
+    table { width: 100%; border-collapse: collapse; margin: 1.2em 0; }
+    th, td { padding: 0.55em 0.7em; border: 1px solid #bbb; text-align: left; vertical-align: top; }
+    code { font-family: ui-monospace, SFMono-Regular, Consolas, monospace; }
+    .equation { margin: 1.2em 0; text-align: center; font-family: Georgia, serif; }
+    .source-note {
+      margin: -0.35em 0 2.2em;
+      padding: 0.85em 1em;
+      background: #f6f7f8;
+      border-left: 3px solid #6b7280;
+      color: #3f4650;
+      font-size: 0.92em;
+    }
+    .source-note a { color: #1d4ed8; }
+  </style>
+</head>
+<body>
+  <article>
+<h1>P46. Factory: Fast Contact for Robotic Assembly</h1>
+<div class="source-note"><p>Narang, Yashraj; Storey, Kier; Akinola, Iretiayo; Macklin, Miles; Reist, Philipp; Wawrzyniak, Lukasz; Guo, Yunrong; Moravanszky, Adam; State, Gavriel; Lu, Michelle; Handa, Ankur; Fox, Dieter</p>
+<p>2022년 (arXiv 최초 공개) · v1 · PDF 21쪽 · 접촉 simulation과 실물 전이</p>
+<p><a href="https://arxiv.org/abs/2205.03532v1">공식 원문·서지</a> · <a href="https://arxiv.org/pdf/2205.03532v1">원문 PDF 열기</a> · <a href="https://arxiv.org/pdf/2205.03532v1">공식 PDF 열기</a></p>
+<p>정리일 2026-12-03 · 독해 범위: PDF §III simulation, §IV–V controller·RL, §VI–VII 논의·제한점 선별 독해</p></div>
+<blockquote><p>TCCP 재현 실험의 접촉 engine·controller 조건을 명시해야 하는 이유를 제공한다. 단순히 같은 simulator를 썼다는 정보만으로 force fidelity가 보장되지는 않는다.</p></blockquote>
+<h2>1. 방법</h2><p>Factory는 SDF collision, contact reduction, Gauss-Seidel solver를 결합한 접촉 simulation과 assembly asset·controller를 제공한다. 이를 이용해 pick/place/screw subpolicy를 PPO로 학습한다.</p>
+<h2>2. 실험에서 확인한 범위</h2><p>§III, §IV–V, §VII를 읽었다. nut–bolt를 포함한 고접촉 simulation의 병렬 실행과 controller·observation 비교를 제시한다. motion, force, hybrid action 인터페이스가 서로 다른 학습 문제를 만든다는 점도 확인할 수 있다.</p>
+<h2>3. 한계와 해석의 경계</h2><p>이 논문에서 sim-to-real은 주요 후속 과제다. thin-shell/낮은 tessellation mesh, 변형 가능한 부품, regrasp 등의 한계를 명시한다. 고성공률 simulation 결과를 실물 assembly 성과로 소개해서는 안 된다.</p>
+<h2>4. TCCP 조사에서의 위치</h2><p>TCCP 재현 실험의 접촉 engine·controller 조건을 명시해야 하는 이유를 제공한다. 단순히 같은 simulator를 썼다는 정보만으로 force fidelity가 보장되지는 않는다.</p>
+<p>독해 우선순위: 비교. 이 표시는 조사 목적에 따른 판단이며 논문의 품질 순위가 아니다.</p>
+<h2>5. 독해 위치와 출처</h2><p><a href="https://arxiv.org/pdf/2205.03532v1#page=4">PDF p.4</a>, <a href="https://arxiv.org/pdf/2205.03532v1#page=5">PDF p.5</a>, <a href="https://arxiv.org/pdf/2205.03532v1#page=8">PDF p.8</a>, <a href="https://arxiv.org/pdf/2205.03532v1#page=10">PDF p.10</a>, <a href="https://arxiv.org/pdf/2205.03532v1#page=11">PDF p.11</a></p>
+<p>방법·평가 요약은 원문의 보고이고, TCCP 관련성 및 명시한 범위 해석은 조사자의 판단이다. 전 페이지 정독·실험 재현을 의미하지 않는다.</p><p>arXiv 공개본의 서지다. 이 페이지는 학회 채택 여부를 별도로 추정하지 않는다.</p>
+<p><a href="https://arxiv.org/pdf/2205.03532v1">공개 PDF 출처</a> · <a href="../download_manifest.json">수집 URL·파일 hash 기록</a> · <a href="../readings/P46.md">한국어 Markdown 독해 기록</a></p>
+<p><a href="../papers.html">50편 목록</a> · <a href="../index.html">종합 리뷰</a> · <a href="../tccp.html">TCCP 원자료 검증</a></p>
+</article>
+</body>
+</html>

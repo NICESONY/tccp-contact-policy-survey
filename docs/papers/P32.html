@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>P32 · TAX-Pose</title>
+  <style>
+    html { background: #fff; color: #111; }
+    body {
+      max-width: 900px;
+      margin: 40px auto;
+      padding: 0 24px 64px;
+      background: #fff;
+      color: #111;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Noto Sans KR", Arial, sans-serif;
+      font-size: 17px;
+      line-height: 1.75;
+    }
+    h1 { margin: 0 0 1.2em; font-size: 2.2em; line-height: 1.25; }
+    h2 {
+      margin: 2.8em 0 0.8em;
+      padding-top: 1.35em;
+      border-top: 1px solid #c9c9c9;
+      font-size: 1.65em;
+      line-height: 1.35;
+    }
+    h1 + h2 { margin-top: 2.2em; }
+    h3 { margin: 1.8em 0 0.6em; font-size: 1.25em; line-height: 1.4; }
+    p { margin: 0.8em 0; }
+    ul, ol { margin: 0.8em 0; padding-left: 1.6em; }
+    li { margin: 0.25em 0; }
+    blockquote {
+      margin: 1.2em 0;
+      padding-left: 1em;
+      border-left: 4px solid #bbb;
+    }
+    table { width: 100%; border-collapse: collapse; margin: 1.2em 0; }
+    th, td { padding: 0.55em 0.7em; border: 1px solid #bbb; text-align: left; vertical-align: top; }
+    code { font-family: ui-monospace, SFMono-Regular, Consolas, monospace; }
+    .equation { margin: 1.2em 0; text-align: center; font-family: Georgia, serif; }
+    .source-note {
+      margin: -0.35em 0 2.2em;
+      padding: 0.85em 1em;
+      background: #f6f7f8;
+      border-left: 3px solid #6b7280;
+      color: #3f4650;
+      font-size: 0.92em;
+    }
+    .source-note a { color: #1d4ed8; }
+  </style>
+</head>
+<body>
+  <article>
+<h1>P32. TAX-Pose: Task-Specific Cross-Pose Estimation for Robot Manipulation</h1>
+<div class="source-note"><p>Pan, Chuer; Okorn, Brian; Zhang, Harry; Eisner, Ben; Held, David</p>
+<p>2022년 (arXiv 최초 공개) · v3 · PDF 31쪽 · 기하 표현과 좌표 정합</p>
+<p><a href="https://arxiv.org/abs/2211.09325v3">공식 원문·서지</a> · <a href="https://arxiv.org/pdf/2211.09325v3">원문 PDF 열기</a> · <a href="https://arxiv.org/pdf/2211.09325v3">공식 PDF 열기</a></p>
+<p>정리일 2026-12-03 · 독해 범위: PDF §4 방법, 실험 및 제한점 선별 독해</p></div>
+<blockquote><p>도구 pose 추정과 목표 관계 예측을 분리하는 설계의 대안이다. wrench·compliance를 다루는 접촉 정책과 동일한 비교 항목으로 취급해서는 안 된다.</p></blockquote>
+<h2>1. 방법</h2><p>TAX-Pose는 두 물체 점군 사이의 virtual soft correspondence를 예측하고 residual로 대응점을 이동시킨 뒤, differentiable weighted SVD로 작업 관계를 만족시키는 rigid cross-pose를 구한다. 방법에서 명시하는 구조적 성질은 translation equivariance다.</p>
+<h2>2. 실험에서 확인한 범위</h2><p>§4의 세 단계와 §6의 상대 배치 평가를 읽었다. NDF 계열 배치 작업 및 PartNet-Mobility 기반 평가와 실제 로봇 실험을 제시한다. grasp와 place를 위한 pose 예측을 동작 계획에 연결한다.</p>
+<h2>3. 한계와 해석의 경계</h2><p>현재 문제 정의는 주어진 anchor에 대해 하나의 모호하지 않은 목표 pose가 있다는 가정을 둔다. 분할 정확도·가림에 민감하고, 다중 가능한 관계를 하나의 pose로 표현하는 데 한계가 있다.</p>
+<h2>4. TCCP 조사에서의 위치</h2><p>도구 pose 추정과 목표 관계 예측을 분리하는 설계의 대안이다. wrench·compliance를 다루는 접촉 정책과 동일한 비교 항목으로 취급해서는 안 된다.</p>
+<p>독해 우선순위: 비교. 이 표시는 조사 목적에 따른 판단이며 논문의 품질 순위가 아니다.</p>
+<h2>5. 독해 위치와 출처</h2><p><a href="https://arxiv.org/pdf/2211.09325v3#page=4">PDF p.4</a>, <a href="https://arxiv.org/pdf/2211.09325v3#page=5">PDF p.5</a>, <a href="https://arxiv.org/pdf/2211.09325v3#page=7">PDF p.7</a>, <a href="https://arxiv.org/pdf/2211.09325v3#page=9">PDF p.9</a></p>
+<p>방법·평가 요약은 원문의 보고이고, TCCP 관련성 및 명시한 범위 해석은 조사자의 판단이다. 전 페이지 정독·실험 재현을 의미하지 않는다.</p><p>arXiv 공개본의 서지다. 이 페이지는 학회 채택 여부를 별도로 추정하지 않는다.</p>
+<p><a href="https://arxiv.org/pdf/2211.09325v3">공개 PDF 출처</a> · <a href="../download_manifest.json">수집 URL·파일 hash 기록</a> · <a href="../readings/P32.md">한국어 Markdown 독해 기록</a></p>
+<p><a href="../papers.html">50편 목록</a> · <a href="../index.html">종합 리뷰</a> · <a href="../tccp.html">TCCP 원자료 검증</a></p>
+</article>
+</body>
+</html>

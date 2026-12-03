@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>TCCP 원자료 검증과 독해 범위</title>
+  <style>
+    html { background: #fff; color: #111; }
+    body {
+      max-width: 900px;
+      margin: 40px auto;
+      padding: 0 24px 64px;
+      background: #fff;
+      color: #111;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Noto Sans KR", Arial, sans-serif;
+      font-size: 17px;
+      line-height: 1.75;
+    }
+    h1 { margin: 0 0 1.2em; font-size: 2.2em; line-height: 1.25; }
+    h2 {
+      margin: 2.8em 0 0.8em;
+      padding-top: 1.35em;
+      border-top: 1px solid #c9c9c9;
+      font-size: 1.65em;
+      line-height: 1.35;
+    }
+    h1 + h2 { margin-top: 2.2em; }
+    h3 { margin: 1.8em 0 0.6em; font-size: 1.25em; line-height: 1.4; }
+    p { margin: 0.8em 0; }
+    ul, ol { margin: 0.8em 0; padding-left: 1.6em; }
+    li { margin: 0.25em 0; }
+    blockquote {
+      margin: 1.2em 0;
+      padding-left: 1em;
+      border-left: 4px solid #bbb;
+    }
+    table { width: 100%; border-collapse: collapse; margin: 1.2em 0; }
+    th, td { padding: 0.55em 0.7em; border: 1px solid #bbb; text-align: left; vertical-align: top; }
+    code { font-family: ui-monospace, SFMono-Regular, Consolas, monospace; }
+    .equation { margin: 1.2em 0; text-align: center; font-family: Georgia, serif; }
+    .source-note {
+      margin: -0.35em 0 2.2em;
+      padding: 0.85em 1em;
+      background: #f6f7f8;
+      border-left: 3px solid #6b7280;
+      color: #3f4650;
+      font-size: 0.92em;
+    }
+    .source-note a { color: #1d4ed8; }
+  </style>
+</head>
+<body>
+  <article>
+<h1>TCCP: 확보한 근거와 아직 확인하지 못한 내용</h1>
+<div class="source-note"><p>2026-12-03 · 대상은 RiTA 2026 WP1L.26, <em>Learning Contact-Rich Manipulation with Tools: Toward Transfer across Grasps</em>, Jiwon Kim·Min Jun Kim (KAIST)이다. 이번 대화에는 원본 포스터 파일이 첨부되지 않았다. 사용자가 붙여 넣은 설명과 공식 프로그램 초록을 구분해서 검토했다.</p><p><a href="https://ras.papercept.net/conferences/conferences/RITA26/program/RITA26_ContentListWeb_1.html#wp1l_26">공식 프로그램 초록</a> · <a href="https://irsl-robotics.github.io/selected_publications/">IRSL 공식 논문 목록</a> · <a href="https://irsl-robotics.github.io/profiles/">IRSL 구성원</a></p></div>
+<blockquote><p>확인된 중심은 tool-centric 표현을 이용한 simulation의 미학습 파지 전이다. 힘의 기준점과 controller의 세부 구현은 공개 초록만으로 모두 복원할 수 없다.</p></blockquote>
+<h2>1. 공식 초록에서 확인한 내용</h2>
+<p>tool geometry·motion·wrench·action을 도구 기준으로 정렬하고, 관측 가능한 도구에서 frame을 추정하며, flow matching으로 짧은 action sequence를 생성한다. 이를 wrist target으로 변환하고 compliant controller로 실행한다. 평가 대상은 simulated peg insertion과 wiping의 unseen grasp다.</p>
+<table><thead><tr><th>작업</th><th>TCCP</th><th>Wrist 기준 비교</th></tr></thead><tbody><tr><td>Peg insertion</td><td>98.7%</td><td>43.0%</td></tr><tr><td>Wiping</td><td>96.8%</td><td>55.0%</td></tr></tbody></table>
+<p>위 수치는 저자가 초록에 보고한 결과다. 이번 문헌 조사에서 실행·재현하지 않았다. 시행 횟수, seed, uncertainty, 세부 grasp split과 baseline의 모든 조건은 이 숫자만으로 알 수 없다.</p>
+<h2>2. 사용자 메모에 있지만 현재 원자료로 검증하지 못한 항목</h2>
+<ul><li>World-FM의 0.2%·18.6%와 상세 ablation 표.</li><li>MuJoCo, RGB-D, 보이는 점군 중심을 원점으로 쓰는 정확한 지각 구성.</li><li>원본 포스터의 wrench 식, admittance 원점과 gain, 비교군의 물리적 compliance 정합.</li><li>이미 grasp한 상태에서 시작하는지, 파지 sampling과 trial 수, 실물 또는 새로운 tool geometry 평가.</li></ul>
+<p>이 항목들을 틀렸다고 판정한 것이 아니다. 원본 파일이 없는 상태에서 직접 확인된 사실로 재기록하지 않았다. 일반적인 wrench 변환의 지렛팔 항은 물리적으로 필요한 내용이지만, 그 일반식의 타당성과 TCCP의 실제 구현 확인은 별개의 문제다.</p>
+<h2>3. 공개 원자료 검색 범위</h2>
+<p>공식 제목·TCCP 약어·저자 조합으로 검색하고 RiTA 프로그램, IRSL 논문·구성원 페이지, 연결된 공개 GitHub 자료와 CV를 확인했다. 두 차례 조사의 원문 snapshot과 검색 기록은 상위 연구 폴더에 보관했다. 그 범위에서 TCCP 전문·독립 프로젝트·코드 링크는 찾지 못했다. 이는 비공개 자료가 없거나 앞으로도 공개되지 않는다는 뜻이 아니다. 확인한 CV는 오래된 문서여서 미등재를 미출판의 근거로 사용하지 않았다.</p>
+<p>ContactFlowFilter는 연구실의 인접 연구로 확인했지만 이번에 전문 PDF를 확보한 50편에는 넣지 않았다. SCDP는 전문을 확보해 <a href="papers/P18.html">P18</a>로 포함했다.</p>
+<h2>4. 원문을 얻으면 먼저 확인할 것</h2>
+<ol><li>같은 데이터·model에서 frame만 달라지는지, action label과 controller도 바뀌는지.</li><li>wrench 기준점 이동, tool offset 추정, virtual target 및 gain의 수식과 구현.</li><li>pose/action, wrench, compliance 기준점의 기여 분리 실험.</li><li>oracle frame 대비 추정 frame, 새로운 grasp 영역, 실제 slip·grasp stiffness에 대한 평가.</li></ol>
+<p><a href="index.html">50편 종합 리뷰</a> · <a href="papers.html">문헌별 독해 기록</a></p>
+</article>
+</body>
+</html>

@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>P11 · Force-and-Motion Constrained Planning</title>
+  <style>
+    html { background: #fff; color: #111; }
+    body {
+      max-width: 900px;
+      margin: 40px auto;
+      padding: 0 24px 64px;
+      background: #fff;
+      color: #111;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Noto Sans KR", Arial, sans-serif;
+      font-size: 17px;
+      line-height: 1.75;
+    }
+    h1 { margin: 0 0 1.2em; font-size: 2.2em; line-height: 1.25; }
+    h2 {
+      margin: 2.8em 0 0.8em;
+      padding-top: 1.35em;
+      border-top: 1px solid #c9c9c9;
+      font-size: 1.65em;
+      line-height: 1.35;
+    }
+    h1 + h2 { margin-top: 2.2em; }
+    h3 { margin: 1.8em 0 0.6em; font-size: 1.25em; line-height: 1.4; }
+    p { margin: 0.8em 0; }
+    ul, ol { margin: 0.8em 0; padding-left: 1.6em; }
+    li { margin: 0.25em 0; }
+    blockquote {
+      margin: 1.2em 0;
+      padding-left: 1em;
+      border-left: 4px solid #bbb;
+    }
+    table { width: 100%; border-collapse: collapse; margin: 1.2em 0; }
+    th, td { padding: 0.55em 0.7em; border: 1px solid #bbb; text-align: left; vertical-align: top; }
+    code { font-family: ui-monospace, SFMono-Regular, Consolas, monospace; }
+    .equation { margin: 1.2em 0; text-align: center; font-family: Georgia, serif; }
+    .source-note {
+      margin: -0.35em 0 2.2em;
+      padding: 0.85em 1em;
+      background: #f6f7f8;
+      border-left: 3px solid #6b7280;
+      color: #3f4650;
+      font-size: 0.92em;
+    }
+    .source-note a { color: #1d4ed8; }
+  </style>
+</head>
+<body>
+  <article>
+<h1>P11. Force-and-Motion Constrained Planning for Tool Use</h1>
+<div class="source-note"><p>Rachel Holladay; Tomás Lozano-Pérez; Alberto Rodriguez</p>
+<p>2019년 (출판 서지) · 저자·기관 공개 PDF · PDF 8쪽 · 파지와 실행 가능성</p>
+<p><a href="https://lis.csail.mit.edu/pubs/holladay-iros19.pdf">공식 원문·서지</a> · <a href="https://lis.csail.mit.edu/pubs/holladay-iros19.pdf">원문 PDF 열기</a> · <a href="https://lis.csail.mit.edu/pubs/holladay-iros19.pdf">공식 PDF 열기</a></p>
+<p>정리일 2026-12-03 · 독해 범위: 1차 저자 PDF §III–IV, p.3–5 및 Fig.8–9 시각 확인; 3차 PDF 보존</p></div>
+<blockquote><p>같은 tool 목표도 파지마다 실제 실행 가능성이 달라진다. TCCP 성공률의 분모에서 물리적으로 불가능한 파지를 별도 표시할 이유를 제공한다.</p></blockquote>
+<h2>1. 방법</h2><p>tool path와 요구 wrench를 받아 파지 안정성, 로봇 기구학, 관절 토크와 충돌 제약을 함께 만족하는 도구 사용 계획을 구한다.</p>
+<h2>2. 실험에서 확인한 범위</h2><p>저자 원고 §III–IV와 Fig.8–9에서 힘과 운동의 제약을 함께 고려한 계획을 확인했다.</p>
+<h2>3. 한계와 해석의 경계</h2><p>학습 정책이나 미지 접촉 환경에 대한 일반적인 closed-loop 적응을 제시한 연구로 보지 않는다.</p>
+<h2>4. TCCP 조사에서의 위치</h2><p>같은 tool 목표도 파지마다 실제 실행 가능성이 달라진다. TCCP 성공률의 분모에서 물리적으로 불가능한 파지를 별도 표시할 이유를 제공한다.</p>
+<p>독해 우선순위: 핵심. 이 표시는 조사 목적에 따른 판단이며 논문의 품질 순위가 아니다.</p>
+<h2>5. 독해 위치와 출처</h2><p><a href="https://lis.csail.mit.edu/pubs/holladay-iros19.pdf#page=3">PDF p.3</a>, <a href="https://lis.csail.mit.edu/pubs/holladay-iros19.pdf#page=4">PDF p.4</a>, <a href="https://lis.csail.mit.edu/pubs/holladay-iros19.pdf#page=5">PDF p.5</a></p>
+<p>방법·평가 요약은 원문의 보고이고, TCCP 관련성 및 명시한 범위 해석은 조사자의 판단이다. 전 페이지 정독·실험 재현을 의미하지 않는다.</p><p>확보 서지의 출판 정보: IROS 2019</p>
+<p><a href="https://lis.csail.mit.edu/pubs/holladay-iros19.pdf">공개 PDF 출처</a> · <a href="../download_manifest.json">수집 URL·파일 hash 기록</a> · <a href="../readings/P11.md">한국어 Markdown 독해 기록</a></p>
+<p><a href="../papers.html">50편 목록</a> · <a href="../index.html">종합 리뷰</a> · <a href="../tccp.html">TCCP 원자료 검증</a></p>
+</article>
+</body>
+</html>
